@@ -193,10 +193,10 @@ PROPS AND CONTINUITY: Preserve only these specifically named elements where they
 Do not invent extra people, machines, weapons, windows, columns, arches, rings, light bands, text, symbols or logos. No watermark, no captions, no duplicated limbs, no malformed hands. Respect all reference identities and the present-day Bamiyan site; the Buddha niches are empty.
 
 پرامپت ویدیو:
-Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
+Animate shot003.png as the exact first frame. shot002.png is only a previous-shot continuity reference; ref_machine.png is only the machine identity reference. Do not use either reference as the opening frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: همان پای فلزی از راست وارد شود و دقیقاً ۲ تا ۳ سانتی‌متر بالای همان جمجمه بایستد؛ تا پایان شات تماس رخ ندهد.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground around the same skull and foot. No cloth, smoke or new objects.
 LIGHTING stays: near-silhouette against bright white-gold haze, no fill light. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -204,7 +204,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 نور: نور سخت کناری | دوربین: ثابت روی سه‌پایه
 صدا: sfx: dry crack, heavy metal stomp
 عکس سینمایی (cine_004.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 50mm کلوزآپ برخورد,  جمجمه و پای فلزی فقط با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
-جستجو: extreme close-up portrait heavy metal foot crushing dry bone in dust hard side lighting cinematic film still reference
+جستجو: tight ground-level close-up dark gunmetal Terminator foot suspended directly above a dry human skull, exact point of impact, hard side lighting, cinematic film still reference
 آپلود در عکس‌ساز: shot003.png ← ref_machine.png ← prop_skull.png ← loc_outer_basin.png ← cine_004.jpg
 آپلود در Vids: shot004.png + shot003.png + ref_machine.png | shot004.png فریم اول است؛ shot003.png فقط مرجع تداوم | بساز 4 ثانیه
 
