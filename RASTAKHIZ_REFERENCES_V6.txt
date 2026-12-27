@@ -143,16 +143,22 @@ The central CORE WELL connected directly to the white archive hall, same archite
 پرامپت:
 One compact autonomous scout drone, front, side and underside views of the exact same device. A 45-centimetre matte-black angular wedge body, four small enclosed ducted lift fans, one central recessed amber-red optical eye, two short stabilising fins, weathered graphite metal. Minimal, practical and mechanically plausible. No weapons, no humanoid parts, no extra eyes, no text or logo.
 
-================ ۴) چه مرجع‌های قدیمی دیگر استفاده نشوند ================
+================ ۴) وضعیت ریفرنس‌های قدیمی — استفادهٔ درست ================
 
-در نسخهٔ ششم، این‌ها جایگزین می‌شوند:
-- ref_fortress.png → ref_black_citadel.png
-- env_desert.png و env_bones.png → loc_bamiyan_master.png + loc_outer_basin.png + loc_bamiyan_niches.png
-- env_river.png → loc_red_channel.png
-- env_hall.png → loc_white_archive.png
-- env_core.png و ref_mind.png → loc_core_well.png + ref_mind.png
-- prop_fuel_tank.png → prop_fuel_tank.png
-- مرجع‌های قدیمی سفینه، سرباز و لباس فقط در صورتی حفظ شوند که طراحی‌شان قبلاً تأیید شده باشد.
+ریفرنس‌های قدیمی را حذف یا دوباره‌سازی نکن. استفادهٔ آن‌ها طبق جدول سازگاری بالاتر در همین فایل و خط‌های «آپلود در عکس‌ساز / Vids» در RASTAKHIZ_V6.txt مشخص شده است.
+
+سه ریفرنس قدیمی که از نظر طراحی با نسخهٔ ششم تضاد دارند، نباید به‌عنوان مرجع مستقیم شکل و معماری آپلود شوند:
+- ref_fortress.png: شکل برج قدیمی باریک و متمایل بود؛ ساختمان نهایی V6 مربع و عریض است. مرجع مستقیم ساختمان فقط ref_black_citadel.png است.
+- env_hall.png: ستون‌های کلاسیک دارد؛ سالون نهایی V6 هشت بالهٔ سازه‌ای یکپارچه دارد. مرجع مستقیم سالون فقط loc_white_archive.png است.
+- env_core.png: برای معماری نهایی کافی نیست؛ فقط می‌تواند حس رنگ آب، انعکاس و نور را منتقل کند. جای‌گیری مغز و سازه از loc_core_well.png می‌آید.
+
+ریفرنس‌های قدیمی دیگر نقش کمکی و مشخص دارند، نه جایگزین مرجع‌های جدید:
+- prop_skull.png، prop_aircraft/ref_aircraft.png، prop_binoculars.png، prop_rifle.png، prop_sniper.png، prop_round.png، prop_radio.png، ref_card.png، ref_mind.png و prop_fuel_tank.png همان آبجیکت‌های ساخته‌شدهٔ قبلی هستند و طبق شات‌های تعیین‌شده دوباره استفاده می‌شوند.
+- env_bones.png و env_desert.png فقط می‌توانند بافت زمین، ماسه و گردوخاک را منتقل کنند؛ جغرافیای بامیان و دشت بیرونی را loc_bamiyan_master.png و loc_outer_basin.png تعیین می‌کنند.
+- env_river.png فقط برای ظاهر و رنگ سطح آب سرخ است؛ شکل آبراه، بستر و جایگاه آن را loc_red_channel.png تعیین می‌کند.
+- env_core.png فقط برای آب و نور فضای مرکزی است؛ هندسه و محور مغز را loc_core_well.png تعیین می‌کند.
+
+بنابراین در شات اول حتماً prop_skull.png را همراه مرجع‌های مکان جدید استفاده کن؛ لازم نیست جمجمه را دوباره بسازی. اما برای ساختمان سیاه و سالون سفید باید مرجع‌های جدید V6 ساخته شوند، چون طرح قدیمی آن‌ها همان مشکلی را دارد که در نسخهٔ پنجم شناسایی کردیم.
 
 ================ ۵) قواعد بارگذاری مرجع‌ها ================
 
