@@ -142,3 +142,17 @@ One compact autonomous scout drone, front, side and underside views of the exact
 - هر شات فقط یک نقطهٔ توجه اصلی داشته باشد. جزئیات تزئینی اضافه نکن.
 - گردوخاک در شات‌های بیرونی طبیعی و وابسته به باد باشد؛ نه مه یکنواختی که همه‌چیز را محو کند.
 - آثار بامیان را محترمانه و مطابق وضعیت امروز نشان بده؛ مجسمهٔ کامل بودا را بازسازی نکن.
+
+
+---- ref_aircraft.png ----
+ورودی مرجع: عکس سفینه فقط برای مقیاس، نور و حس حرکت؛ طرح آن کاپی نشود.
+پرامپت:
+Create one original heavy desert aircraft, front, side and underside views of the exact same craft. A broad crescent-shaped dark iron flying wing, low central spine, four round downward lift thrusters, one thin amber running light along the spine, no visible cockpit glass, no insignia, no lettering. Realistic industrial structure, weathered dark metal, fine dust, clean silhouette readable against a plain hazy grey background. Do not copy any existing film vehicle.
+
+---- prop_paper_heart_v6.png ----
+ورودی مرجع: بدون عکس.
+پرامپت:
+A single small off-white paper card, approximately 85 by 55 millimetres, shown front, back and in a child's hand. Slightly softened and worn paper edges, one crooked hand-drawn heart made with a red wax crayon on the front, no writing, no letters, no numbers. The drawing must be imperfect and unmistakably childlike. The reverse is blank. Photorealistic macro prop reference on a neutral grey surface, no other objects, no text, no watermark.
+
+یادآوری وضعیت حلقه‌های بیرونی ساختمان:
+در آغاز فیلم فقط دو خط نخست از پایین روشن و کم‌نور باشند. شات 023 خط سوم را روشن می‌کند. شات 041 خط چهارم را روشن می‌کند. شات 086 خط پنجم را روشن می‌کند. پس از هر روشن‌شدن، تمام خط‌های قبلی روشن باقی بمانند و هیچ خطی خاموش یا جابه‌جا نشود.
