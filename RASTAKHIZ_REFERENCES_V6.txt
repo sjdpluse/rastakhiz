@@ -1,6 +1,6 @@
 رستاخیز — کتابچهٔ مرجع بصری و تولید
 نسخهٔ ۶ — Bamiyan / The Black Citadel
-این فایل مکمل نسخهٔ پنجم است. فایل‌های V5 را حذف یا بازنویسی نکن؛ برای تولید جدید فقط از مرجع‌های V6 استفاده کن.
+این فایل مکمل نسخهٔ پنجم است و با ریفرنس‌های ساخته‌شدهٔ RASTAKHIZ_REFERENCES.txt سازگار است. هیچ ریفرنس قدیمی را دوباره نساز؛ فقط مرجع‌های جدید مکان/معماری V6 را بساز و آبجیکت‌های قدیمی را مطابق جدول سازگاری به شات‌ها اضافه کن. فایل‌های V5 را حذف یا بازنویسی نکن.
 
 هدف هنری
 یک فیلم علمی‌تخیلی حماسی با جغرافیای قابل‌باور بامیان، مقیاس عظیم، قاب‌های ساده و دقیق، گردوخاک واقعی، لباس‌های فرسوده و معماری یکپارچه. الهام از زبان سینمایی Dune در مقیاس، سکوت، نور طبیعی و نسبت انسان به محیط است؛ نه کپی‌کردن لباس، معماری، قاب یا طراحی اختصاصی آن فیلم.
@@ -41,6 +41,49 @@ ref_card.png
 - در محور نبرد، حرکت سجاد از چپ به راست است. دوربین بدون دلیل از خط ۱۸۰ درجه عبور نکند.
 - باد غالب در تمام نماهای متصل، گردوخاک را از چپ قاب به راست می‌برد. جهت شن، ردپا، شنل و دود را میان دو شات عوض نکن.
 - بامیان را به صحرای عربستان تبدیل نکن: صخره‌های فرسوده، سنگ‌ریزه، رسوبات آبرفتی و کوه‌های هندوکش باید قابل تشخیص بمانند. در دشت بیرونی، باد می‌تواند پشته‌های ماسه‌ای بلند و تپه‌های کشیده بسازد؛ این بخش، چشم‌انداز آینده‌نگر و تخیلی اطراف بامیان است، نه ادعای جغرافیای دقیق تمام دره.
+
+================ سازگاری با RASTAKHIZ_REFERENCES.txt — مهم ================
+
+تمام ریفرنس‌هایی که از فایل اصلی RASTAKHIZ_REFERENCES.txt ساخته‌ای حفظ می‌شوند. لازم نیست آن‌ها را دوباره بسازی. V6 فقط برای هر شات مشخص می‌کند کدام ریفرنس قدیمی را کنار مرجع‌های جدید بگذاری.
+
+ریفرنس‌های قدیمی که مستقیماً در شات‌ها استفاده می‌شوند:
+- prop_skull.png: شات‌های 001، 003 و 004؛ مرجع دقیق شکل جمجمه.
+- ref_machine.png: تمام شات‌های دارای سرباز ماشین.
+- ref_commander.png / ref_commander_face.png: شات‌های دارای فرمانده.
+- ref_aircraft.png: شات‌های 008 و 009؛ همان سفینهٔ قبلاً ساخته‌شده.
+- prop_binoculars.png: شات‌های 012 و 014؛ شکل دوربین دوچشمی خجسته.
+- prop_rifle.png: شات‌های سجاد که شکل تفنگ در قاب مهم است.
+- prop_sniper.png: شات‌های 044 و 045؛ شکل تفنگ تک‌تیرانداز.
+- prop_round.png: شات‌های 033 و 044؛ مرمی یگانه.
+- prop_radio.png: شات‌هایی که رادیو در دست یا نزدیک دهان است، به‌ویژه 064، 074 و 093.
+- ref_card.png: شات‌های مربوط به کارت اصلی سجاد، از جمله 024، 025، 081، 082، 085، 095، 098 و 106.
+- prop_fuel_tank.png: شات‌های 043، 046 و 048؛ همان مخزن قدیمی، نه یک مخزن تازه.
+- ref_mind.png: شات‌های 042 و 078 تا 083، 090، 091، 095 و 098؛ فقط برای ظاهر و جزئیات فلز. شمار حلقه‌ها در V6 دقیقاً سه است.
+- kit_sajad.png / kit_khojasta.png / kit_both.png: هرجا تمام تجهیزات و لباس کامل شخصیت در قاب دیده می‌شود.
+
+ریفرنس‌های قدیمی که فقط نقش کمکی دارند:
+- env_bones.png: فقط برای بافت زمین خشک، استخوان و گردوخاک؛ مکان اصلی را تعیین نمی‌کند.
+- env_desert.png: فقط برای بافت ریگ، پشته‌های ماسه و حرکت باد؛ جغرافیای اصلی را تعیین نمی‌کند.
+- env_river.png: فقط برای رنگ و حرکت سطح آب سرخ در شات‌های رود؛ شکل زمین و موقعیت بامیان را تعیین نمی‌کند.
+- env_core.png: فقط برای حس آب، انعکاس و نور فضای مرکزی؛ معماری و جای‌گیری مغز را تعیین نمی‌کند.
+
+سه ریفرنس قدیمی نباید به‌عنوان مرجع مستقیم طراحی در شات‌ها استفاده شوند، چون با طراحی اصلاح‌شدهٔ V6 تضاد دارند:
+- ref_fortress.png: برج قبلی باریک/مخروطی بود؛ سیتادل جدید مربع و عریض است. به‌جای آن ref_black_citadel.png را استفاده کن.
+- env_hall.png: ستون‌های کلاسیک دارد؛ به‌جای آن loc_white_archive.png را استفاده کن.
+- env_core.png: برای معماری نهایی به‌تنهایی کافی نیست؛ فقط رنگ آب و نور آن قابل استفاده است، معماری از loc_core_well.png می‌آید.
+
+ترتیب آپلود:
+1. هویت شخصیت/ماشین (اگر در قاب است).
+2. آبجیکت دقیق قدیمی، مانند prop_skull.png یا prop_rifle.png.
+3. مرجع مکان جدید V6، مانند loc_outer_basin.png یا loc_white_archive.png.
+4. عکس سینمایی cine_XXX.jpg همیشه آخرین مرجع عکس‌ساز باشد.
+در Vids، تصویر shotXXX.png اول است و بعد حداکثر دو ریفرنس مهم؛ عکس cine را هرگز به Vids نده.
+
+نمونهٔ دقیق شات اول:
+عکس‌ساز: prop_skull.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_001.jpg
+Vids: shot001.png + prop_skull.png + loc_outer_basin.png
+به این ترتیب شکل جمجمه از مرجع قدیمی حفظ می‌شود، ولی محیط مطابق طراحی جدید بامیان ساخته می‌شود.
+
 
 ================ ۳) مرجع‌های جدید مکان و آبجیکت ================
 
@@ -85,19 +128,15 @@ The interior threshold of the same black citadel: one straight, 60-metre-long co
 A vast, silent WHITE ARCHIVE HALL inside the same square black citadel. The room is 24 metres wide and 42 metres long, with a 16-metre-high ceiling. The architecture is a precise continuation of the citadel's square geometry: eight monumental white ceramic structural fins integrated into the side walls and ceiling, four on each side, tapering upward as load-bearing ribs; they are NOT Greek or Roman columns and have no capitals or bases. Eight transparent vertical stasis capsules are recessed into matching wall bays, four per side, each containing one calm clothed adult silhouette. A thin 2-centimetre sheet of still water covers the dark-white floor and reflects the fins. At the far end, the floor opens into one circular central core well. One long narrow ceiling light slot, cold diffuse top light, precise symmetry, clean uncluttered design. No marble veining, no classical capitals, no statues, no extra pillars, no random furniture, no text.
 
 ---- loc_core_well.png ----
-ورودی مرجع: loc_white_archive.png + ref_mind_v6.png.
+ورودی مرجع: loc_white_archive.png + ref_mind.png.
 پرامپت:
 The central CORE WELL connected directly to the white archive hall, same architectural axis and material logic. A circular black-water shaft, 18 metres in diameter, is cut into the white floor. The shaft is surrounded by a continuous white ceramic annulus that transitions into dark basalt ribs descending into the well. At the centre, a faceted black computational core is suspended 2 metres above the water by a precise mechanical magnetic gantry: four slim vertical carbon struts attach the outer ring assembly to the upper circular frame. Three concentric black-metal rings surround the core, each mechanically supported and aligned on one vertical axis. At the bottom centre of the pool is one low black terminal plinth with a single narrow white-lit card slot, visible through the water. Volumetric shafts from the ceiling, subtle caustics and a few amber points. No free-floating unexplained object, no extra rings, no second terminal, no columns.
 
----- ref_mind_v6.png ----
-ورودی مرجع: بدون عکس؛ از loc_core_well.png فقط برای مکان و جای‌گیری استفاده کن.
-پرامپت:
-A precise object reference of ONE mechanical computational mind, shown from front and three-quarter views with identical proportions. A faceted black polyhedral core, approximately 5 metres across, enclosed by exactly THREE interlocking concentric black-metal rings on one vertical axis. Six thin radial sensor vanes sit around the outer ring. Four small mechanical suspension joints connect the ring assembly to four slim carbon struts; the object is designed to be suspended by the gantry in the attached core-well location. Restrained amber-red micro-lights deep inside the core, no face, no skull, no brain tissue, no organic flesh, no extra rings, no water, no room, no text. Photorealistic practical science-fiction machinery, dark brushed metal, physically plausible construction.
+---- ref_mind.png (مرجع موجود از نسخهٔ پنجم — دوباره نساز) ----
+این آبجیکت قبلاً ساخته شده و مستقیماً قابل استفاده است. از آن برای حفظ جنس فلز، سطح چندوجهی هسته و جزئیات مکانیکی استفاده کن. اگر تصویر قدیمی بیش از سه حلقه یا تیغه‌های اضافی نشان می‌دهد، آن عناصر را در تصویر جدید تکرار نکن: طراحی نهایی دقیقاً سه حلقهٔ مکانیکی، چهار اتصال نگهدارنده و یک محور عمودی دارد. جای‌گیری و سیستم تعلیق را فقط از loc_core_well.png بگیر.
 
----- prop_fuel_tank_v6.png ----
-ورودی مرجع: بدون عکس.
-پرامپت:
-One industrial fuel tank prop, front and three-quarter views of the exact same object. A vertical weathered steel cylinder, 8 metres high and 4 metres in diameter, mounted on four heavy steel legs, two thick feed pipes entering its lower side, one exposed isolation valve, one small amber pressure gauge and realistic service welds. Dust, rust and heat discoloration. Designed to stand beside the black citadel's outer wall. No explosion, no flames, no people, no text or logos.
+---- prop_fuel_tank.png (مرجع موجود از نسخهٔ پنجم — دوباره نساز) ----
+از همان مخزن سوخت استوانه‌ای زنگ‌زده و پایه‌دار که قبلاً ساخته‌ای استفاده کن. شکل، تعداد پایه‌ها، لوله‌ها، شیر و نسبت‌های آن ثابت بماند. در نسخهٔ ششم فقط جای آن کنار دیوار بیرونی سیتادل مشخص شده است؛ آن را با مخزن دیگری عوض نکن.
 
 ---- prop_scout_drone_v6.png ----
 ورودی مرجع: ref_machine.png فقط برای جنس و خانوادهٔ فلز.
@@ -111,8 +150,8 @@ One compact autonomous scout drone, front, side and underside views of the exact
 - env_desert.png و env_bones.png → loc_bamiyan_master.png + loc_outer_basin.png + loc_bamiyan_niches.png
 - env_river.png → loc_red_channel.png
 - env_hall.png → loc_white_archive.png
-- env_core.png و ref_mind.png → loc_core_well.png + ref_mind_v6.png
-- prop_fuel_tank.png → prop_fuel_tank_v6.png
+- env_core.png و ref_mind.png → loc_core_well.png + ref_mind.png
+- prop_fuel_tank.png → prop_fuel_tank.png
 - مرجع‌های قدیمی سفینه، سرباز و لباس فقط در صورتی حفظ شوند که طراحی‌شان قبلاً تأیید شده باشد.
 
 ================ ۵) قواعد بارگذاری مرجع‌ها ================
