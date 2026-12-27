@@ -86,7 +86,7 @@ BAMIYAN / THE BLACK CITADEL
 این متن را در آغاز هر پرامپت عکس بگذار؛ بعد فقط کارت شات مربوط را اضافه کن:
 
 MASTER IMAGE PROMPT (ENGLISH):
-Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final composition is 2.39:1 scope; if generating on a 16:9 canvas, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Use the attached character image only for exact identity and costume, the attached location image only for the same architecture and geography, and the attached prop sheet only for the exact object design. A cinematic composition reference may guide framing, camera height, lens perspective and light direction only; never copy its people, costumes or objects. Preserve the established Bamiyan geography, screen direction, building dimensions, five exterior light bands, three mechanical mind rings and exact prop continuity. Natural skin and fabric texture, physically plausible materials, subtle film grain, restrained ochre/black/chalk-white palette, realistic atmospheric dust. One frame, one clear visual idea, no collage, no panels, no text, no logo, no watermark, no extra objects or people.
+Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final composition is 2.39:1 scope; if generating on a 16:9 canvas, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Use character images only for exact identity and costume; reuse the prebuilt legacy prop sheets for exact object continuity; use the new V6 location images for Bamiyan geography and redesigned architecture. Legacy environment references may contribute only the material, dust, water colour or light role stated in the compatibility section, never replace the V6 geography or geometry. A cinematic composition reference may guide framing, camera height, lens perspective and light direction only; never copy its people, costumes or objects. Preserve the established Bamiyan geography, screen direction, building dimensions, five exterior light bands, three mechanical mind rings and exact prop continuity. Natural skin and fabric texture, physically plausible materials, subtle film grain, restrained ochre/black/chalk-white palette, realistic atmospheric dust. One frame, one clear visual idea, no collage, no panels, no text, no logo, no watermark, no extra objects or people.
 
 ============================================================
 ۴) پرامپت مادر برای ساخت ویدیو
@@ -104,18 +104,18 @@ MASTER VIDEO PROMPT + بخش حرکت همان کارت = پرامپت Vids.
 ۵) شات‌به‌شات — قالب کامل تولید عکس و ویدیو
 ============================================================
 
-برای هر شات این ترتیب را رعایت کن: ابتدا عکس سینمایی cine_XXX.jpg را با عبارت جستجو پیدا کن؛ سپس مرجع‌های هویت/مکان/آبجیکت را به عکس‌ساز بده و cine را آخر اضافه کن. تصویر خروجی را با نام shotXXX.png ذخیره کن. در Google Vids، shotXXX.png نخستین مرجع باشد و بعد فقط حداکثر دو مرجع هویت یا آبجیکت مهم را اضافه کن. برای هر شات پرامپت عکس و ویدیو جداگانه نوشته شده است. زمان «بساز» مدت تولید کلیپ است؛ مدت نهایی تدوین همان مدت درج‌شده در عنوان شات است.
+سازگاری ریفرنس‌ها: هر آبجیکت یا وسیله‌ای که قبلاً از RASTAKHIZ_REFERENCES.txt ساخته‌ای، دوباره نساز. در خط «آپلود در عکس‌ساز» نام همان فایل قدیمی را در کنار مرجع‌های جدید V6 می‌بینی. به‌طور مشخص، شات 001 از prop_skull.png استفاده می‌کند؛ یعنی جمجمهٔ ساخته‌شدهٔ قبلی را حتماً همراه مرجع مکان آپلود کن. ترتیب عکس‌ساز در این فایل از چپ به راست است و cine همیشه آخرین مرجع است. تصویر خروجی را shotXXX.png ذخیره کن. در Vids، shotXXX.png نخستین مرجع است و بعد حداکثر دو مرجع هویت/آبجیکت مهم را اضافه کن. فایل cine را به Vids نده. زمان «بساز» مدت تولید کلیپ است؛ مدت نهایی تدوین همان مدت درج‌شده در عنوان شات است.
 
 ---- شات 001: جمجمه | 0:00 | نهایی 3 ثانیه ----
 نور: نور سخت کناری | دوربین: اسلایدر کوتاه و کنترل‌شده
 صدا: sfx: desert wind, sand trickle
 عکس سینمایی (cine_001.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 100mm macro، دوربین هم‌سطح شن,  جمجمه در یک‌سوم چپ و طاقچهٔ خالی بامیان فقط به شکل لکهٔ محو در پس‌زمینه با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up weathered human skull half buried gravel at ground level hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: loc_outer_basin.png ← loc_bamiyan_master.png ← cine_001.jpg
-آپلود در Vids: shot001.png + loc_outer_basin.png + loc_bamiyan_master.png | بساز 5 ثانیه
+آپلود در عکس‌ساز: prop_skull.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_001.jpg
+آپلود در Vids: shot001.png + prop_skull.png + loc_outer_basin.png | بساز 5 ثانیه
 
 پرامپت عکس:
-Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
+Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume; use the already-created legacy prop sheets (such as prop_skull.png, prop_rifle.png, prop_sniper.png, prop_round.png, ref_card.png, ref_mind.png and prop_fuel_tank.png) to preserve the exact object already designed; use V6 location references only to lock the redesigned Bamiyan geography and new architecture. If a legacy environment image is attached, follow its stated limited role (texture, water colour or light only), never its outdated geometry. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
 FRAME: 100mm macro، دوربین هم‌سطح شن؛ جمجمه در یک‌سوم چپ و طاقچهٔ خالی بامیان فقط به شکل لکهٔ محو در پس‌زمینه. Make the composition immediately readable, with one dominant focal point, deliberate foreground/midground/background separation, clean negative space and physically plausible perspective. Preserve the stated screen direction and subject placement. Do not add a second camera angle, collage or reference-sheet panels.
 No human character appears unless the FRAME line explicitly names one.
 LOCATION: Authentic Bamiyan Valley in central Afghanistan: weathered tan conglomerate cliffs, the two enormous EMPTY Buddha niches and smaller cave openings, distant rugged Hindu Kush layers, sparse irrigated land near the river and dry alluvial gravel flats. The historic statues are absent; never reconstruct intact statues.
@@ -161,8 +161,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: hydraulic servo
 عکس سینمایی (cine_003.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 24mm زاویهٔ بسیار پایین,  جمجمه پایین چپ، پای ماشین از راست وارد شود,  برج در دوردست با سیلوئت در غبار؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up giant mechanical foot entering dusty foreground natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_machine.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_003.jpg
-آپلود در Vids: shot003.png + ref_machine.png + loc_outer_basin.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_machine.png ← prop_skull.png ← loc_outer_basin.png ← cine_003.jpg
+آپلود در Vids: shot003.png + ref_machine.png + prop_skull.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -186,8 +186,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: dry crack, heavy metal stomp
 عکس سینمایی (cine_004.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 50mm کلوزآپ برخورد,  جمجمه و پای فلزی فقط با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait heavy metal foot crushing dry bone in dust hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_machine.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_004.jpg
-آپلود در Vids: shot004.png + ref_machine.png + loc_outer_basin.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_machine.png ← prop_skull.png ← loc_outer_basin.png ← cine_004.jpg
+آپلود در Vids: shot004.png + ref_machine.png + prop_skull.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -236,8 +236,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: scanning tone
 عکس سینمایی (cine_006.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 100mm کلوزآپ سه‌رخ سر ماشین,  حفرهٔ چشم در یک‌سوم راست با نور سرخ ماشین؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait robot skull close-up amber eye scan restrained red practical light cinematic film still reference
-آپلود در عکس‌ساز: ref_machine.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_006.jpg
-آپلود در Vids: shot006.png + ref_machine.png + loc_outer_basin.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_machine.png ← cine_006.jpg
+آپلود در Vids: shot006.png + ref_machine.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -261,8 +261,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: distant metal footsteps
 عکس سینمایی (cine_007.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 35mm نمای باز,  پنج سرباز در سه عمق مختلف، نه در یک خط صاف,  سیتادل در راست دوردست، صخره‌ها در چپ با سیلوئت در غبار؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up patrolling skeletal machines across open basin natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_machine.png ← loc_bamiyan_master.png ← loc_outer_basin.png ← cine_007.jpg
-آپلود در Vids: shot007.png + ref_machine.png + loc_bamiyan_master.png | بساز 5 ثانیه
+آپلود در عکس‌ساز: ref_machine.png ← loc_outer_basin.png ← cine_007.jpg
+آپلود در Vids: shot007.png + ref_machine.png + loc_outer_basin.png | بساز 5 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -286,8 +286,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: approaching jet roar
 عکس سینمایی (cine_008.jpg): نمای تله‌فوتو فشرده با لایه‌های عمقی برای 135mm تله‌فوتو,  دو سفینهٔ کوچک نسبت به پهنای دره، فشرده و عظیم دیده شوند با سیلوئت در غبار؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: compressed telephoto cinematic frame two heavy crescent flying wings on distant horizon natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: loc_bamiyan_master.png ← loc_outer_basin.png ← ref_aircraft.png ← cine_008.jpg
-آپلود در Vids: shot008.png + loc_bamiyan_master.png + loc_outer_basin.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_aircraft.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_008.jpg
+آپلود در Vids: shot008.png + ref_aircraft.png + loc_outer_basin.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -311,8 +311,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: jet flyby extreme
 عکس سینمایی (cine_009.jpg): نمای بسیار دور با مقیاس عظیم و شخصیت کوچک برای 18mm از زیر,  شکم سفینه بالای قاب، بخش کوچکی از صخره در پایین با ضدنور ساعت طلایی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme wide cinematic composition low angle large futuristic flying wing flyover natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: loc_outer_basin.png ← loc_bamiyan_master.png ← ref_aircraft.png ← cine_009.jpg
-آپلود در Vids: shot009.png + loc_outer_basin.png + loc_bamiyan_master.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_aircraft.png ← loc_outer_basin.png ← cine_009.jpg
+آپلود در Vids: shot009.png + ref_aircraft.png + loc_outer_basin.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -361,8 +361,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: alert beep, then silence
 عکس سینمایی (cine_011.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 85mm پروفایل سر ردیاب,  پس‌زمینه کاملاً محو، یک نقطهٔ نور در چشم با نور سرخ ماشین؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait robot head turning through windblown dust restrained red practical light cinematic film still reference
-آپلود در عکس‌ساز: ref_machine.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_011.jpg
-آپلود در Vids: shot011.png + ref_machine.png + loc_outer_basin.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_machine.png ← cine_011.jpg
+آپلود در Vids: shot011.png + ref_machine.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -386,8 +386,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: cloth, breathing
 عکس سینمایی (cine_012.jpg): نمای متوسط با ترکیب‌بندی یک‌سوم و فضای نگاه برای 50mm medium از پشت و کنار,  خجسته روی شکم، بدن مورب در امتداد لبهٔ پشته، rifle روی پشت با ضدنور ساعت طلایی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic medium shot veiled desert scout lying prone on a ridge with binoculars natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_012.jpg
-آپلود در Vids: shot012.png + ref_khojasta.png + loc_outer_basin.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_khojasta.png ← prop_binoculars.png ← loc_outer_basin.png ← cine_012.jpg
+آپلود در Vids: shot012.png + ref_khojasta.png + prop_binoculars.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -411,7 +411,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: heartbeat
 عکس سینمایی (cine_013.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 85mm POV دوربین دوچشمی,  ماشین در مرکز، برج سیاه در پس‌زمینهٔ راست با سیلوئت در غبار؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait robot seen through binocular circular field of view natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_machine.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_013.jpg
+آپلود در عکس‌ساز: ref_machine.png ← loc_outer_basin.png ← cine_013.jpg
 آپلود در Vids: shot013.png + ref_machine.png + loc_outer_basin.png | بساز 4 ثانیه
 
 پرامپت عکس:
@@ -436,8 +436,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: نفس حبس‌شده
 عکس سینمایی (cine_014.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 85mm side close-up,  دوربین دوچشمی از جلوی چشم پایین می‌آید و چشم خجسته آشکار می‌شود با ضدنور ساعت طلایی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait veiled woman's eyes revealed as binoculars lower natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta_face.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_014.jpg
-آپلود در Vids: shot014.png + ref_khojasta_face.png + loc_outer_basin.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_khojasta_face.png ← prop_binoculars.png ← cine_014.jpg
+آپلود در Vids: shot014.png + ref_khojasta_face.png + prop_binoculars.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -461,8 +461,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: single cello note
 عکس سینمایی (cine_015.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 100mm extreme close-up فقط چشم‌ها میان روبند,  یک چشم در نقطهٔ طلایی قاب با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait extreme close-up eyes above desert face veil hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta_face.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_015.jpg
-آپلود در Vids: shot015.png + ref_khojasta_face.png + loc_outer_basin.png | بساز 5 ثانیه
+آپلود در عکس‌ساز: ref_khojasta_face.png ← cine_015.jpg
+آپلود در Vids: shot015.png + ref_khojasta_face.png | بساز 5 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -512,8 +512,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: thick water dip
 عکس سینمایی (cine_017.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 100mm macro,  دست سجاد از گوشهٔ پایین وارد آب سرخ تیره شود، بازتاب ساختمان روی سطح با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up gloved hand touching dark rust red water macro hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_red_channel.png ← cine_017.jpg
-آپلود در Vids: shot017.png + ref_sajad.png + loc_red_channel.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_sajad.png ← loc_red_channel.png ← env_river.png ← cine_017.jpg
+آپلود در Vids: shot017.png + ref_sajad.png + env_river.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -537,8 +537,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: single drops, reverb
 عکس سینمایی (cine_018.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 100mm macro,  قطره‌ها از نوک انگشتان، پس‌زمینهٔ تاریک با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up water drops falling from fingertips macro backlight hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_red_channel.png ← cine_018.jpg
-آپلود در Vids: shot018.png + ref_sajad.png + loc_red_channel.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_sajad.png ← loc_red_channel.png ← env_river.png ← cine_018.jpg
+آپلود در Vids: shot018.png + ref_sajad.png + env_river.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -562,8 +562,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: نفس
 عکس سینمایی (cine_019.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 85mm close-up پروفایل سجاد,  رنگ سرخ فقط در انعکاس زیر چشم با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait dusty male face reflected by rust red water hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad_face.png ← loc_red_channel.png ← cine_019.jpg
-آپلود در Vids: shot019.png + ref_sajad_face.png + loc_red_channel.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_sajad_face.png ← loc_red_channel.png ← env_river.png ← cine_019.jpg
+آپلود در Vids: shot019.png + ref_sajad_face.png + env_river.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -587,8 +587,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: drop impact deep
 عکس سینمایی (cine_020.jpg): نمای متوسط با ترکیب‌بندی یک‌سوم و فضای نگاه برای 50mm سطح آب در پیش‌زمینه,  انعکاس دقیق پنج خط نور ساختمان موج بردارد با ضدنور ساعت طلایی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic medium shot black tower reflection breaking across rippled red water natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: loc_red_channel.png ← ref_black_citadel.png ← cine_020.jpg
-آپلود در Vids: shot020.png + loc_red_channel.png + ref_black_citadel.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_black_citadel.png ← loc_red_channel.png ← env_river.png ← cine_020.jpg
+آپلود در Vids: shot020.png + ref_black_citadel.png + env_river.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -637,8 +637,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: سجاد: «این رود... قبلاً آب بود.»
 عکس سینمایی (cine_022.jpg): نمای متوسط با ترکیب‌بندی یک‌سوم و فضای نگاه برای 50mm over-shoulder از کنار سجاد,  بخشی از آب در پیش‌زمینه و خجسته محو در بلندی با رامبرانت؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic medium shot quiet male close-up beside mineral channel at dusk natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_red_channel.png ← cine_022.jpg
-آپلود در Vids: shot022.png + ref_sajad.png + loc_red_channel.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: ref_sajad_face.png ← ref_khojasta_face.png ← loc_red_channel.png ← cine_022.jpg
+آپلود در Vids: shot022.png + ref_sajad_face.png + ref_khojasta_face.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -687,8 +687,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: ضربان قلب آرام؛ sfx: heartbeat + soft glass hum
 عکس سینمایی (cine_024.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 85mm insert روی سینه,  دست سجاد کارت را از جیب قلب بیرون بکشد با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up hand drawing dark glass card from chest pocket hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad_face.png ← loc_red_channel.png ← ref_card.png ← cine_024.jpg
-آپلود در Vids: shot024.png + ref_sajad_face.png + ref_card.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: ref_sajad.png ← ref_card.png ← loc_red_channel.png ← cine_024.jpg
+آپلود در Vids: shot024.png + ref_sajad.png + ref_card.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -712,8 +712,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: یک لحظه خندهٔ کودک؛ sfx: child laugh distant reverb
 عکس سینمایی (cine_025.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 100mm macro پشت کارت,  قلب کج کودکانه دقیقاً در مرکز با رامبرانت؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up macro child drawn heart on reverse of dark glass card natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_card.png ← loc_red_channel.png ← cine_025.jpg
-آپلود در Vids: shot025.png + ref_card.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_card.png ← env_river.png ← loc_red_channel.png ← cine_025.jpg
+آپلود در Vids: shot025.png + ref_card.png + env_river.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -787,8 +787,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: Mars شروع؛ sfx: servo power up
 عکس سینمایی (cine_028.jpg): نمای بسیار دور با مقیاس عظیم و شخصیت کوچک برای 24mm extreme wide,  ردیف‌های ماشین در سه لایه تا افق، فرمانده هنوز از سربازها جدا نشده,  سیتادل در راست با غروب آبی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme wide cinematic composition endless layered ranks of skeletal machines before black citadel blue hour natural light cinematic film still reference
-آپلود در عکس‌ساز: ref_machine.png ← loc_outer_basin.png ← ref_black_citadel.png ← cine_028.jpg
-آپلود در Vids: shot028.png + ref_machine.png + loc_outer_basin.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: ref_machine.png ← ref_black_citadel.png ← loc_outer_basin.png ← cine_028.jpg
+آپلود در Vids: shot028.png + ref_machine.png + ref_black_citadel.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -812,8 +812,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: mechanical servo
 عکس سینمایی (cine_029.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 100mm روی سه سر ماشین در سه عمق,  چشم‌ها نقطه‌های کم‌نور با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait three mechanical skulls in layered telephoto composition hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_machine.png ← loc_outer_basin.png ← ref_black_citadel.png ← cine_029.jpg
-آپلود در Vids: shot029.png + ref_machine.png + loc_outer_basin.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_machine.png ← cine_029.jpg
+آپلود در Vids: shot029.png + ref_machine.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -837,8 +837,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: giant metal footstep
 عکس سینمایی (cine_030.jpg): کلوزآپ سینمایی با پس‌زمینهٔ تفکیک‌شده برای 35mm low close-up,  پای سنگین فرمانده از راست وارد، شن زیر وزن فشرده شود با سیلوئت در غبار؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic close-up heavy commander machine foot compressing gravel natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_commander_face.png ← loc_outer_basin.png ← ref_black_citadel.png ← cine_030.jpg
-آپلود در Vids: shot030.png + ref_commander_face.png + loc_outer_basin.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_commander.png ← loc_outer_basin.png ← cine_030.jpg
+آپلود در Vids: shot030.png + ref_commander.png + loc_outer_basin.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -888,8 +888,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: metal pickup foley
 عکس سینمایی (cine_032.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 50mm low insert,  دست سجاد از شن تفنگ را برمی‌دارد با ضدنور ساعت طلایی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up armoured hand lifting angular sci-fi rifle from gravel natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_outer_basin.png ← ref_black_citadel.png ← cine_032.jpg
-آپلود در Vids: shot032.png + ref_sajad.png + loc_outer_basin.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_sajad.png ← prop_rifle.png ← loc_outer_basin.png ← cine_032.jpg
+آپلود در Vids: shot032.png + ref_sajad.png + prop_rifle.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -913,8 +913,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: tiny metal chime
 عکس سینمایی (cine_033.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 100mm macro,  یک مرمی در کف دست خجسته، انگشتان واضح با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up single brass round in gloved palm macro hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta.png ← loc_outer_basin.png ← ref_black_citadel.png ← cine_033.jpg
-آپلود در Vids: shot033.png + ref_khojasta.png + loc_outer_basin.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_khojasta.png ← prop_round.png ← loc_outer_basin.png ← cine_033.jpg
+آپلود در Vids: shot033.png + ref_khojasta.png + prop_round.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1139,8 +1139,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: سکوت؛ صدای مغز: sfx: deep synthetic voice
 عکس سینمایی (cine_042.jpg): نمای بسیار دورِ معماری از محور مرکزی شفت مغز، با مقیاس واضح و تقارن مهندسی؛ فقط قاب، ارتفاع دوربین، لنز و جهت نور را مرجع بگیر
 جستجو: wide symmetrical futuristic black mechanical core suspended above circular pool white ceramic shaft architecture cinematic still
-آپلود در عکس‌ساز: loc_core_well.png ← ref_mind_v6.png ← cine_042.jpg
-آپلود در Vids: shot042.png + loc_core_well.png + ref_mind_v6.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: loc_core_well.png ← ref_mind.png ← env_core.png ← cine_042.jpg
+آپلود در Vids: shot042.png + loc_core_well.png + ref_mind.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1163,8 +1163,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: metal creak, fuel hum
 عکس سینمایی (cine_043.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 35mm نمای متوسط مخزن سوخت کنار دیوار سیاه,  دروازهٔ ساختمان در دوردست و گردوخاک از چپ با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up industrial fuel tank beside black monolithic structure hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: loc_citadel_approach.png ← prop_fuel_tank_v6.png ← cine_043.jpg
-آپلود در Vids: shot043.png + prop_fuel_tank_v6.png + loc_citadel_approach.png | بساز 5 ثانیه
+آپلود در عکس‌ساز: loc_citadel_approach.png ← prop_fuel_tank.png ← cine_043.jpg
+آپلود در Vids: shot043.png + prop_fuel_tank.png + loc_citadel_approach.png | بساز 5 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1188,7 +1188,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: bolt action click
 عکس سینمایی (cine_044.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 100mm macro مرمی یگانه در دست خجسته و سپس محفظهٔ تفنگ با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up single brass cartridge being loaded into sniper rifle macro hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta.png ← loc_citadel_approach.png ← prop_round.png ← cine_044.jpg
+آپلود در عکس‌ساز: ref_khojasta.png ← prop_round.png ← prop_sniper.png ← cine_044.jpg
 آپلود در Vids: shot044.png + ref_khojasta.png + prop_round.png | بساز 5 ثانیه
 
 پرامپت عکس:
@@ -1238,8 +1238,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: ضربان
 عکس سینمایی (cine_046.jpg): نمای متوسط با ترکیب‌بندی یک‌سوم و فضای نگاه برای POV دوربین تفنگ، لولهٔ مخزن سوخت در مرکز,  ساختمان در عقب محو با سیلوئت در غبار؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic wide or medium film still sniper rifle point of view on industrial fuel tank natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: prop_fuel_tank_v6.png ← loc_citadel_approach.png ← cine_046.jpg
-آپلود در Vids: shot046.png + prop_fuel_tank_v6.png + loc_citadel_approach.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: prop_fuel_tank.png ← loc_citadel_approach.png ← cine_046.jpg
+آپلود در Vids: shot046.png + prop_fuel_tank.png + loc_citadel_approach.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1263,8 +1263,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: خجسته زیر لب: «یک گلوله... یک صبح.» بعد سکوت و sfx: sniper shot with echo
 عکس سینمایی (cine_047.jpg): کلوزآپ سینمایی با پس‌زمینهٔ تفکیک‌شده برای 85mm close-up خجسته از کنار,  لبهٔ دوربین تفنگ در پیش‌زمینه با ضدنور ساعت طلایی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic close-up woman sniper close-up controlled breath in warm desert light natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta_face.png ← loc_citadel_approach.png ← loc_outer_basin.png ← cine_047.jpg
-آپلود در Vids: shot047.png + ref_khojasta_face.png + loc_citadel_approach.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: ref_khojasta_face.png ← loc_outer_basin.png ← cine_047.jpg
+آپلود در Vids: shot047.png + ref_khojasta_face.png + loc_outer_basin.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1288,8 +1288,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: نیم ثانیه سکوت بعد sfx: massive explosion
 عکس سینمایی (cine_048.jpg): نمای بسیار دور با مقیاس عظیم و شخصیت کوچک برای 24mm extreme wide,  مخزن در یک‌سوم راست، سیتادل دورتر، پشتهٔ بامیان در چپ,  شخصیت‌ها در مسیر انفجار نباشند با نور آتش؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme wide cinematic composition fuel tank explosion far from monumental black citadel firelight cinematic film still reference
-آپلود در عکس‌ساز: prop_fuel_tank_v6.png ← loc_citadel_approach.png ← loc_bamiyan_master.png ← cine_048.jpg
-آپلود در Vids: shot048.png + prop_fuel_tank_v6.png + loc_citadel_approach.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: prop_fuel_tank.png ← ref_black_citadel.png ← loc_bamiyan_master.png ← cine_048.jpg
+آپلود در Vids: shot048.png + prop_fuel_tank.png + ref_black_citadel.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1313,8 +1313,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: single synchronized servo
 عکس سینمایی (cine_049.jpg): کلوزآپ سینمایی با پس‌زمینهٔ تفکیک‌شده برای 85mm سه سرباز در سه عمق,  فرمانده در این شات نباشد با نور آتش؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic close-up three machine soldiers turning heads in perfect unison firelight cinematic film still reference
-آپلود در عکس‌ساز: ref_machine.png ← loc_citadel_approach.png ← loc_outer_basin.png ← cine_049.jpg
-آپلود در Vids: shot049.png + ref_machine.png + loc_citadel_approach.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_machine.png ← cine_049.jpg
+آپلود در Vids: shot049.png + ref_machine.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1338,8 +1338,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: running sand, drums
 عکس سینمایی (cine_050.jpg): نمای عمودی از بالا با هندسهٔ واضح برای 24mm top-down عمودی,  سجاد یک نقطهٔ کوچک در زمین روشن، سایهٔ بلند و مسیر مستقیم تا دیوار با ضدنور ساعت طلایی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: overhead top-down tiny runner and long shadow overhead on pale gravel natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← kit_sajad.png ← loc_outer_basin.png ← cine_050.jpg
-آپلود در Vids: shot050.png + ref_sajad.png + loc_outer_basin.png | بساز 5 ثانیه
+آپلود در عکس‌ساز: ref_sajad.png ← prop_rifle.png ← loc_outer_basin.png ← cine_050.jpg
+آپلود در Vids: shot050.png + ref_sajad.png + prop_rifle.png | بساز 5 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1363,8 +1363,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: radio; «برو»
 عکس سینمایی (cine_051.jpg): نمای متوسط با ترکیب‌بندی یک‌سوم و فضای نگاه برای 35mm side medium,  سجاد به دیوار سیاه می‌رسد و در سایهٔ یک فرورفتگی می‌چسبد با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic medium shot armoured man pressed against black basalt wall hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_citadel_approach.png ← loc_outer_basin.png ← cine_051.jpg
-آپلود در Vids: shot051.png + ref_sajad.png + loc_citadel_approach.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: ref_sajad.png ← prop_rifle.png ← loc_citadel_approach.png ← cine_051.jpg
+آپلود در Vids: shot051.png + ref_sajad.png + prop_rifle.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1388,8 +1388,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: موسیقی قطع، یک نت بم
 عکس سینمایی (cine_052.jpg): کلوزآپ سینمایی با پس‌زمینهٔ تفکیک‌شده برای 85mm profile فرمانده در پیش‌زمینه,  آتش در عمق محو، ساختمان در خط نگاه او با نور سرخ ماشین؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic close-up skull commander ignoring distant explosion turning to gate restrained red practical light cinematic film still reference
-آپلود در عکس‌ساز: ref_commander.png ← loc_citadel_approach.png ← loc_outer_basin.png ← cine_052.jpg
-آپلود در Vids: shot052.png + ref_commander.png + loc_citadel_approach.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: ref_commander.png ← ref_machine.png ← loc_citadel_approach.png ← cine_052.jpg
+آپلود در Vids: shot052.png + ref_commander.png + ref_machine.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1513,8 +1513,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: heavy stone door slam
 عکس سینمایی (cine_057.jpg): نمای متوسط با ترکیب‌بندی یک‌سوم و فضای نگاه برای 50mm از داخل راهروی سیاه به سوی دروازه,  قاب متقارن و خطوط مستقیم با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic medium shot symmetrical black basalt entrance corridor rectangular gate hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: loc_black_spine_corridor.png ← cine_057.jpg
-آپلود در Vids: shot057.png + loc_black_spine_corridor.png | بساز 5 ثانیه
+آپلود در عکس‌ساز: loc_black_spine_corridor.png ← ref_black_citadel.png ← cine_057.jpg
+آپلود در Vids: shot057.png + loc_black_spine_corridor.png + ref_black_citadel.png | بساز 5 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1538,7 +1538,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: پیانو؛ sfx: water steps
 عکس سینمایی (cine_058.jpg): نمای بسیار دور و کاملاً متقارن از محور مرکزی سالون سفید، با شخصیت کوچک برای نشان‌دادن مقیاس؛ فقط قاب، ارتفاع دوربین، لنز و جهت نور را مرجع بگیر
 جستجو: extreme wide symmetrical white futuristic archive hall structural fins recessed glass capsules reflective shallow water cinematic architecture
-آپلود در عکس‌ساز: ref_sajad.png ← loc_white_archive.png ← kit_sajad.png ← cine_058.jpg
+آپلود در عکس‌ساز: ref_sajad.png ← kit_sajad.png ← loc_white_archive.png ← cine_058.jpg
 آپلود در Vids: shot058.png + ref_sajad.png + loc_white_archive.png | بساز 6 ثانیه
 
 پرامپت عکس:
@@ -1663,8 +1663,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: heartbeat
 عکس سینمایی (cine_063.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 85mm insert دست روی جیب کارت در سینه,  پس‌زمینهٔ سفید محو با سفید سرد از بالا؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up hand touching chest card pocket white hall close-up natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_white_archive.png ← kit_sajad.png ← cine_063.jpg
-آپلود در Vids: shot063.png + ref_sajad.png + loc_white_archive.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_sajad.png ← kit_sajad.png ← loc_white_archive.png ← cine_063.jpg
+آپلود در Vids: shot063.png + ref_sajad.png + kit_sajad.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1688,8 +1688,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: «سجاااااد!» با افکت رادیو
 عکس سینمایی (cine_064.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 85mm close-up خجسته بیرون، رادیو در دست و گردوخاک در پس‌زمینه با نور آتش؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up veiled woman shouting into shoulder radio close-up firelight cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta_face.png ← loc_outer_basin.png ← cine_064.jpg
-آپلود در Vids: shot064.png + ref_khojasta_face.png + loc_outer_basin.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: ref_khojasta_face.png ← prop_radio.png ← loc_outer_basin.png ← cine_064.jpg
+آپلود در Vids: shot064.png + ref_khojasta_face.png + prop_radio.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1765,8 +1765,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: energy rifle bursts
 عکس سینمایی (cine_067.jpg): نمای متوسط با ترکیب‌بندی یک‌سوم و فضای نگاه برای 35mm medium,  سجاد از آب بلند می‌شود و یک بار شلیک می‌کند با نور سخت کناری؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic medium shot wet armoured man rising and firing in white hall hard side lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_white_archive.png ← kit_sajad.png ← cine_067.jpg
-آپلود در Vids: shot067.png + ref_sajad.png + loc_white_archive.png | بساز 5 ثانیه
+آپلود در عکس‌ساز: ref_sajad.png ← prop_rifle.png ← loc_white_archive.png ← cine_067.jpg
+آپلود در Vids: shot067.png + ref_sajad.png + prop_rifle.png | بساز 5 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1840,8 +1840,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: low servo growl
 عکس سینمایی (cine_070.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 100mm extreme close-up چشم فرمانده,  انعکاس خط سفید سالون روی فلز با نور سرخ ماشین؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait extreme close-up red mechanical eye polished metal restrained red practical light cinematic film still reference
-آپلود در عکس‌ساز: ref_commander_face.png ← loc_white_archive.png ← cine_070.jpg
-آپلود در Vids: shot070.png + ref_commander_face.png + loc_white_archive.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_commander_face.png ← cine_070.jpg
+آپلود در Vids: shot070.png + ref_commander_face.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -1942,8 +1942,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: خجسته: «به من فکر نکن! به صبحی فکر کن که او بیدار می‌شود. برو!»
 عکس سینمایی (cine_074.jpg): کلوزآپ سینمایی با پس‌زمینهٔ تفکیک‌شده برای 85mm close-up خجسته و رادیو,  فضای خالی مقابل نگاهش حفظ شود با نور آتش؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic close-up veiled woman speaking into radio emotional close-up firelight cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta_face.png ← loc_outer_basin.png ← cine_074.jpg
-آپلود در Vids: shot074.png + ref_khojasta_face.png + loc_outer_basin.png | بساز 7 ثانیه
+آپلود در عکس‌ساز: ref_khojasta_face.png ← prop_radio.png ← loc_outer_basin.png ← cine_074.jpg
+آپلود در Vids: shot074.png + ref_khojasta_face.png + prop_radio.png | بساز 7 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -2017,7 +2017,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: dive splash, then muffled
 عکس سینمایی (cine_077.jpg): نمای زیر آب با پرتوهای نور و عمق قابل‌خواندن برای 21mm wide profile,  سجاد از لبهٔ شفت مرکزی به آب عمیق شیرجه بزند با نور زیر آب؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: wide underwater cinema shot man diving into deep circular black water shaft underwater volumetric lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_core_well.png ← loc_white_archive.png ← cine_077.jpg
+آپلود در عکس‌ساز: ref_sajad.png ← loc_core_well.png ← cine_077.jpg
 آپلود در Vids: shot077.png + ref_sajad.png + loc_core_well.png | بساز 5 ثانیه
 
 پرامپت عکس:
@@ -2042,7 +2042,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: underwater ambience
 عکس سینمایی (cine_078.jpg): نمای زیر آب با پرتوهای نور و عمق قابل‌خواندن برای 24mm underwater wide,  سجاد از بالا به سمت terminal کف شفت پایین می‌رود، مغز در محور بالای او با نور زیر آب؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: wide underwater cinema shot underwater man descending toward small illuminated card slot underwater volumetric lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_core_well.png ← ref_mind_v6.png ← cine_078.jpg
+آپلود در عکس‌ساز: ref_sajad.png ← loc_core_well.png ← ref_mind.png ← cine_078.jpg
 آپلود در Vids: shot078.png + ref_sajad.png + loc_core_well.png | بساز 6 ثانیه
 
 پرامپت عکس:
@@ -2067,8 +2067,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: «احتمال پیروزی شما: صفر»
 عکس سینمایی (cine_079.jpg): نمای زیر آب با پرتوهای نور و عمق قابل‌خواندن برای 24mm low-angle از نزدیکی کف شفت رو به مغز و سطح آب,  فرمانده به شکل سایه بالای آب با نور زیر آب؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: wide underwater cinema shot underwater low angle black mechanical rings above underwater volumetric lighting cinematic film still reference
-آپلود در عکس‌ساز: loc_core_well.png ← ref_mind_v6.png ← cine_079.jpg
-آپلود در Vids: shot079.png + loc_core_well.png + ref_mind_v6.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: ref_commander.png ← loc_core_well.png ← ref_mind.png ← cine_079.jpg
+آپلود در Vids: shot079.png + ref_commander.png + loc_core_well.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -2092,8 +2092,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: سجاد (صدای ذهن): «تو هیچ‌وقت حکم بازی نکرده‌ای.»
 عکس سینمایی (cine_080.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 85mm underwater close-up سجاد,  چشم‌ها به مغز بالا نگاه کنند، نور شکسته از سطح با نور زیر آب؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait underwater male portrait looking up through volumetric rays underwater volumetric lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad_face.png ← loc_core_well.png ← cine_080.jpg
-آپلود در Vids: shot080.png + ref_sajad_face.png + loc_core_well.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: ref_sajad_face.png ← loc_core_well.png ← ref_mind.png ← cine_080.jpg
+آپلود در Vids: shot080.png + ref_sajad_face.png + ref_mind.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -2117,8 +2117,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: یک نت ارگ؛ sfx: organ low note
 عکس سینمایی (cine_081.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 50mm insert,  دست کارت را از جیب داخلی سینه بیرون آورد با نور زیر آب؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up hand holding dark glass card underwater underwater volumetric lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_core_well.png ← kit_sajad.png ← cine_081.jpg
-آپلود در Vids: shot081.png + ref_sajad.png + loc_core_well.png | بساز 5 ثانیه
+آپلود در عکس‌ساز: ref_sajad.png ← ref_card.png ← loc_core_well.png ← cine_081.jpg
+آپلود در Vids: shot081.png + ref_sajad.png + ref_card.png | بساز 5 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -2142,8 +2142,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: «حکم... دل است.» sfx: power down rise
 عکس سینمایی (cine_082.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 100mm macro,  کارت در شیار سفید روی plinth مرکزی جا بخورد با نور زیر آب؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up macro dark card entering narrow illuminated slot underwater underwater volumetric lighting cinematic film still reference
-آپلود در عکس‌ساز: loc_core_well.png ← ref_card.png ← cine_082.jpg
-آپلود در Vids: shot082.png + loc_core_well.png + ref_card.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: ref_card.png ← loc_core_well.png ← ref_mind.png ← cine_082.jpg
+آپلود در Vids: shot082.png + ref_card.png + loc_core_well.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -2167,7 +2167,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: weapon charge
 عکس سینمایی (cine_083.jpg): نمای متوسط با ترکیب‌بندی یک‌سوم و فضای نگاه برای 50mm underwater angle رو به سطح,  فرمانده بالای آب، بخشی از سلاح در بالای قاب، سجاد پایین قاب با نور سرخ ماشین؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic medium shot mechanical commander aiming weapon from above water surface restrained red practical light cinematic film still reference
-آپلود در عکس‌ساز: ref_commander.png ← loc_core_well.png ← cine_083.jpg
+آپلود در عکس‌ساز: ref_commander.png ← loc_core_well.png ← ref_mind.png ← cine_083.jpg
 آپلود در Vids: shot083.png + ref_commander.png + loc_core_well.png | بساز 5 ثانیه
 
 پرامپت عکس:
@@ -2217,8 +2217,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: همهٔ صدا ناگهان قطع
 عکس سینمایی (cine_085.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 100mm macro دو انگشت سجاد کارت را تا انتها فشار می‌دهد با نور زیر آب؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up two fingers pressing card fully into underwater terminal underwater volumetric lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_core_well.png ← ref_card.png ← cine_085.jpg
-آپلود در Vids: shot085.png + ref_sajad.png + loc_core_well.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_sajad.png ← ref_card.png ← loc_core_well.png ← cine_085.jpg
+آپلود در Vids: shot085.png + ref_sajad.png + ref_card.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -2342,7 +2342,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: surfacing gasp
 عکس سینمایی (cine_090.jpg): نمای متوسط با ترکیب‌بندی یک‌سوم و فضای نگاه برای 50mm medium از سطح آب,  سجاد سر را بیرون بیاورد، هسته در پس‌زمینه با سفید سرد از بالا؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic medium shot man lifting head from black water beneath mechanical core natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_core_well.png ← cine_090.jpg
+آپلود در عکس‌ساز: ref_sajad.png ← loc_core_well.png ← ref_mind.png ← cine_090.jpg
 آپلود در Vids: shot090.png + ref_sajad.png + loc_core_well.png | بساز 5 ثانیه
 
 پرامپت عکس:
@@ -2367,8 +2367,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: electrical flicker
 عکس سینمایی (cine_091.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 100mm extreme close-up چشم فرمانده,  نور سرخ ضعیف و ناپایدار با نور سرخ ماشین؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait unstable red light inside extreme close-up skull eye socket restrained red practical light cinematic film still reference
-آپلود در عکس‌ساز: ref_commander_face.png ← loc_core_well.png ← cine_091.jpg
-آپلود در Vids: shot091.png + ref_commander_face.png + loc_core_well.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_commander_face.png ← loc_core_well.png ← ref_mind.png ← cine_091.jpg
+آپلود در Vids: shot091.png + ref_commander_face.png + ref_mind.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -2417,8 +2417,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: «تمام شد. بیا بیرون.»
 عکس سینمایی (cine_093.jpg): کلوزآپ سینمایی با پس‌زمینهٔ تفکیک‌شده برای 85mm خجسته در بیرون,  رادیو نزدیک دهان، نور گرم و امید کوتاه با ضدنور ساعت طلایی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic close-up woman speaking hopefully into radio at dusk natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta_face.png ← loc_outer_basin.png ← cine_093.jpg
-آپلود در Vids: shot093.png + ref_khojasta_face.png + loc_outer_basin.png | بساز 6 ثانیه
+آپلود در عکس‌ساز: ref_khojasta_face.png ← prop_radio.png ← loc_outer_basin.png ← cine_093.jpg
+آپلود در Vids: shot093.png + ref_khojasta_face.png + prop_radio.png | بساز 6 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -2467,8 +2467,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: ضربان آهسته
 عکس سینمایی (cine_095.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 100mm macro زیر آب,  دو انگشت روی کارت در شیار، بافت فلز و حباب‌ها واضح با نور زیر آب؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up two fingers holding card in underwater terminal underwater volumetric lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_core_well.png ← ref_card.png ← cine_095.jpg
-آپلود در Vids: shot095.png + ref_sajad.png + loc_core_well.png | بساز 5 ثانیه
+آپلود در عکس‌ساز: ref_sajad.png ← ref_card.png ← loc_core_well.png ← cine_095.jpg
+آپلود در Vids: shot095.png + ref_sajad.png + ref_card.png | بساز 5 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -2542,8 +2542,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: rising tone to silence
 عکس سینمایی (cine_098.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 100mm macro کارت,  قلب سرخ به‌تدریج نور را پر کند، بدون تغییر شکل کارت با نور سرخ ماشین؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up single amber red heart glowing on black glass card macro restrained red practical light cinematic film still reference
-آپلود در عکس‌ساز: loc_core_well.png ← ref_card.png ← cine_098.jpg
-آپلود در Vids: shot098.png + loc_core_well.png + ref_card.png | بساز 4 ثانیه
+آپلود در عکس‌ساز: ref_card.png ← loc_core_well.png ← ref_mind.png ← cine_098.jpg
+آپلود در Vids: shot098.png + ref_card.png + loc_core_well.png | بساز 4 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -2592,7 +2592,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: Nimrod اوج
 عکس سینمایی (cine_100.jpg): نمای متوسط با ترکیب‌بندی یک‌سوم و فضای نگاه برای 50mm medium-wide خجسته در پیش‌زمینه و غبار پشت او,  افق و cliffs محو اما قابل تشخیص با نور آتش؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic medium shot lone woman standing in settling explosion dust firelight cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta.png ← loc_outer_basin.png ← loc_bamiyan_master.png ← cine_100.jpg
+آپلود در عکس‌ساز: ref_khojasta.png ← loc_outer_basin.png ← cine_100.jpg
 آپلود در Vids: shot100.png + ref_khojasta.png + loc_outer_basin.png | بساز 6 ثانیه
 
 پرامپت عکس:
@@ -2617,7 +2617,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: باد
 عکس سینمایی (cine_101.jpg): نمای متوسط از پشت با تمرکز روی دو دست در یک‌سوم پایین قاب و نور غروب نرم؛ فقط قاب، ارتفاع دوربین، لنز و جهت نور را مرجع بگیر
 جستجو: medium rear shot adult woman and small child hands meeting against soft blue hour desert backlight cinematic
-آپلود در عکس‌ساز: ref_khojasta.png ← loc_bamiyan_master.png ← loc_outer_basin.png ← cine_101.jpg
+آپلود در عکس‌ساز: ref_khojasta.png ← loc_bamiyan_master.png ← cine_101.jpg
 آپلود در Vids: shot101.png + ref_khojasta.png + loc_bamiyan_master.png | بساز 6 ثانیه
 
 پرامپت عکس:
@@ -2667,7 +2667,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: صدای کودک
 عکس سینمایی (cine_103.jpg): کلوزآپ سینمایی با پس‌زمینهٔ تفکیک‌شده برای 85mm close-up خجسته,  لبهٔ کلاه/شنل کودک فقط در پایین قاب با غروب آبی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: cinematic close-up veiled woman close-up looking toward unseen child blue hour natural light cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta_face.png ← loc_bamiyan_master.png ← loc_outer_basin.png ← cine_103.jpg
+آپلود در عکس‌ساز: ref_khojasta_face.png ← loc_bamiyan_master.png ← cine_103.jpg
 آپلود در Vids: shot103.png + ref_khojasta_face.png + loc_bamiyan_master.png | بساز 6 ثانیه
 
 پرامپت عکس:
@@ -2692,8 +2692,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: «نه.»
 عکس سینمایی (cine_104.jpg): کلوزآپ بسیار نزدیک با فضای منفی کنترل‌شده برای 100mm extreme close-up چشم و دهان خجسته,  فضای خالی برای مکث با غروب آبی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: extreme close-up portrait extreme close-up woman's eyes and lips at blue hour blue hour natural light cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta_face.png ← loc_bamiyan_master.png ← loc_outer_basin.png ← cine_104.jpg
-آپلود در Vids: shot104.png + ref_khojasta_face.png + loc_bamiyan_master.png | بساز 7 ثانیه
+آپلود در عکس‌ساز: ref_khojasta_face.png ← cine_104.jpg
+آپلود در Vids: shot104.png + ref_khojasta_face.png | بساز 7 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
@@ -2717,7 +2717,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: ویولنسل تنها
 عکس سینمایی (cine_105.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 24mm wide از پشت,  خجسته در برابر کودک زانو بزند,  cliffs و طاقچه‌های خالی در دوردست، خاک آرام می‌نشیند با غروب آبی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up wide rear view woman kneeling beside child in Bamiyan landscape blue hour natural light cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta.png ← loc_bamiyan_master.png ← loc_outer_basin.png ← cine_105.jpg
+آپلود در عکس‌ساز: ref_khojasta.png ← loc_bamiyan_master.png ← cine_105.jpg
 آپلود در Vids: shot105.png + ref_khojasta.png + loc_bamiyan_master.png | بساز 7 ثانیه
 
 پرامپت عکس:
