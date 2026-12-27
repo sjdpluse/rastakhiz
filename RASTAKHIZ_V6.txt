@@ -484,8 +484,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 ---- شات 016: کشف رود | 0:34 | نهایی 3 ثانیه ----
 نور: ضدنور ساعت طلایی | دوربین: کرین آرام رو به بالا و عقب
 صدا: sfx: slow liquid flow
-عکس سینمایی (cine_016.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 24mm نمای خیلی باز از پشت خجسته,  رود سرخ در پایین، سجاد کوچک در کرانه، سیتادل سمت راست و طاقچه‌های خالی بامیان در چپ دوردست با ضدنور ساعت طلایی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
-جستجو: macro close-up two scouts overlooking a mineral water channel from ridge natural cinematic lighting cinematic film still reference
+عکس سینمایی (cine_016.jpg): نمای بسیار دور با لایه‌بندی واضح پیش‌زمینه، رود در میانه و سجاد کوچک در دوردست؛ فقط قاب، ارتفاع دوربین، لنز و جهت نور را مرجع بگیر
+جستجو: extreme wide rear view two scouts overlooking a rust red mineral channel in Bamiyan Valley cinematic landscape golden hour
 آپلود در عکس‌ساز: ref_sajad.png ← ref_khojasta.png ← loc_red_channel.png ← cine_016.jpg
 آپلود در Vids: shot016.png + ref_sajad.png + ref_khojasta.png | بساز 5 ثانیه
 
@@ -1137,8 +1137,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 ---- شات 042: مغز | 1:50 | نهایی 4 ثانیه ----
 نور: سفید سرد از بالا | دوربین: کرین بسیار آرام رو به پایین
 صدا: سکوت؛ صدای مغز: sfx: deep synthetic voice
-عکس سینمایی (cine_042.jpg): نمای زیر آب با پرتوهای نور و عمق قابل‌خواندن برای 24mm نمای استقرار داخل core well,  سالون سفید در اطراف، شفت مرکزی، مغز معلق دقیقاً بالای آب و terminal در کف با سفید سرد از بالا؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
-جستجو: wide underwater cinema shot black geometric mechanical core suspended above circular pool natural cinematic lighting cinematic film still reference
+عکس سینمایی (cine_042.jpg): نمای بسیار دورِ معماری از محور مرکزی شفت مغز، با مقیاس واضح و تقارن مهندسی؛ فقط قاب، ارتفاع دوربین، لنز و جهت نور را مرجع بگیر
+جستجو: wide symmetrical futuristic black mechanical core suspended above circular pool white ceramic shaft architecture cinematic still
 آپلود در عکس‌ساز: loc_core_well.png ← ref_mind_v6.png ← cine_042.jpg
 آپلود در Vids: shot042.png + loc_core_well.png + ref_mind_v6.png | بساز 6 ثانیه
 
@@ -1536,8 +1536,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 ---- شات 058: سالون | 2:40 | نهایی 4 ثانیه ----
 نور: سفید سرد از بالا | دوربین: کرین آرام رو به بالا
 صدا: پیانو؛ sfx: water steps
-عکس سینمایی (cine_058.jpg): نمای زیر آب با پرتوهای نور و عمق قابل‌خواندن برای 21mm ultra-wide از محور مرکزی سالون,  هشت بالهٔ سفید یکپارچه، کپسول‌ها در دیوارها، لایهٔ آب کم‌عمق و شفت در انتها با سفید سرد از بالا؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
-جستجو: wide underwater cinema shot tiny lone figure entering vast white futuristic hall natural cinematic lighting cinematic film still reference
+عکس سینمایی (cine_058.jpg): نمای بسیار دور و کاملاً متقارن از محور مرکزی سالون سفید، با شخصیت کوچک برای نشان‌دادن مقیاس؛ فقط قاب، ارتفاع دوربین، لنز و جهت نور را مرجع بگیر
+جستجو: extreme wide symmetrical white futuristic archive hall structural fins recessed glass capsules reflective shallow water cinematic architecture
 آپلود در عکس‌ساز: ref_sajad.png ← loc_white_archive.png ← kit_sajad.png ← cine_058.jpg
 آپلود در Vids: shot058.png + ref_sajad.png + loc_white_archive.png | بساز 6 ثانیه
 
@@ -1636,8 +1636,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 ---- شات 062: دید گیج | 2:53 | نهایی 2 ثانیه ----
 نور: سفید سرد از بالا | دوربین: تیلت چند درجه‌ای
 صدا: sfx: muffled heartbeat
-عکس سینمایی (cine_062.jpg): نمای زیر آب با پرتوهای نور و عمق قابل‌خواندن برای 24mm POV سجاد,  راهروی سفید و باله‌ها از پشت لایهٔ آب کمی کج و شکسته دیده شوند با سفید سرد از بالا؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
-جستجو: wide underwater cinema shot distorted architectural perspective seen through water surface natural cinematic lighting cinematic film still reference
+عکس سینمایی (cine_062.jpg): نمای POV گسترده از محور سالون، خطوط معماری کمی شکسته در انعکاس لایهٔ آب؛ فقط قاب، ارتفاع دوربین، لنز و جهت نور را مرجع بگیر
+جستجو: wide point of view futuristic white hall distorted reflections seen through shallow water cinematic
 آپلود در عکس‌ساز: loc_white_archive.png ← cine_062.jpg
 آپلود در Vids: shot062.png + loc_white_archive.png | بساز 4 ثانیه
 
@@ -2440,8 +2440,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 ---- شات 094: دروازه | 4:28 | نهایی 2 ثانیه ----
 نور: سفید سرد از بالا | دوربین: ثابت روی سه‌پایه
 صدا: سکوت
-عکس سینمایی (cine_094.jpg): نمای متوسط با ترکیب‌بندی یک‌سوم و فضای نگاه برای 35mm محور مرکزی,  دروازهٔ بستهٔ سیاه در انتهای سالون سفید، انعکاس روی آب با سفید سرد از بالا؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
-جستجو: cinematic medium shot closed rectangular doorway reflected in shallow white hall water natural cinematic lighting cinematic film still reference
+عکس سینمایی (cine_094.jpg): نمای متقارن و مرکزی از دروازهٔ بسته با انعکاس واضح در آب کم‌عمق؛ فقط قاب، ارتفاع دوربین، لنز و جهت نور را مرجع بگیر
+جستجو: centered symmetrical shot closed rectangular black doorway reflected in shallow water minimal white futuristic hall cinematic
 آپلود در عکس‌ساز: loc_white_archive.png ← loc_black_spine_corridor.png ← cine_094.jpg
 آپلود در Vids: shot094.png + loc_white_archive.png + loc_black_spine_corridor.png | بساز 4 ثانیه
 
@@ -2615,8 +2615,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 ---- شات 101: دست کودک | 4:52 | نهایی 4 ثانیه ----
 نور: غروب آبی | دوربین: ثابت روی سه‌پایه
 صدا: باد
-عکس سینمایی (cine_101.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 50mm از پشت,  دست بزرگ خجسته پایین قاب، دست کوچک کودک از چپ وارد شود,  چهرهٔ کودک دیده نشود با غروب آبی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
-جستجو: macro close-up small child's hand taking adult woman's hand from behind blue hour natural light cinematic film still reference
+عکس سینمایی (cine_101.jpg): نمای متوسط از پشت با تمرکز روی دو دست در یک‌سوم پایین قاب و نور غروب نرم؛ فقط قاب، ارتفاع دوربین، لنز و جهت نور را مرجع بگیر
+جستجو: medium rear shot adult woman and small child hands meeting against soft blue hour desert backlight cinematic
 آپلود در عکس‌ساز: ref_khojasta.png ← loc_bamiyan_master.png ← loc_outer_basin.png ← cine_101.jpg
 آپلود در Vids: shot101.png + ref_khojasta.png + loc_bamiyan_master.png | بساز 6 ثانیه
 
@@ -2640,8 +2640,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 ---- شات 102: کارت کاغذی | 4:56 | نهایی 3 ثانیه ----
 نور: غروب آبی | دوربین: دوربین ثابت با تغییر فوکوس کنترل‌شده
 صدا: sfx: paper flutter
-عکس سینمایی (cine_102.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 100mm macro کارت کاغذی در دست کودک,  قلب سرخ کج با مداد رنگی، بدون نوشته با غروب آبی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
-جستجو: macro close-up macro worn paper with crooked red crayon heart in child's hand blue hour natural light cinematic film still reference
+عکس سینمایی (cine_102.jpg): ماکرو از کاغذ کوچک در دست کودک، با فوکوس محدود روی قلب سرخ و لبه‌های کاغذ؛ فقط قاب، ارتفاع دوربین، لنز و جهت نور را مرجع بگیر
+جستجو: macro worn paper card crooked red crayon heart held in child's hand shallow depth of field cinematic
 آپلود در عکس‌ساز: prop_paper_heart_v6.png ← ref_khojasta.png ← cine_102.jpg
 آپلود در Vids: shot102.png + prop_paper_heart_v6.png + ref_khojasta.png | بساز 5 ثانیه
 
