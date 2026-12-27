@@ -127,7 +127,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: شن از کاسهٔ چشم عبور کند.
 CAMERA: اسلایدر بسیار کوتاه، نه زوم. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: باد از چپ به راست Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -152,7 +152,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دانه‌ها با ضرب قدم‌های دوردست دو بار بلرزند.
 CAMERA: کاملاً ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -177,7 +177,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: پای فلزی در هوا مکث کند، هنوز فرود نیاید.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: near-silhouette against bright white-gold haze, no fill light. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -202,7 +202,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: پا پایین بیاید، استخوان خشک بشکند، گرد کوتاه بلند شود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -227,7 +227,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دوربین در یک حرکت پیوسته از ساق تا سر بالا رود.
 CAMERA: کرین واقعی از پایین به بالا. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: یک ماشین Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: near-silhouette against bright white-gold haze, no fill light. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -252,7 +252,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: برق کم‌جان کهربایی یک بار از چپ به راست اسکن کند.
 CAMERA: دالی ۱۰ سانتی‌متری. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -277,7 +277,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: ماشین‌ها با سرعت‌های متفاوت گشت بزنند، گرد زیر پا.
 CAMERA: ریل جانبی آرام. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: near-silhouette against bright white-gold haze, no fill light. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -302,7 +302,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: سفینه‌ها از خط افق عبور کنند.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: near-silhouette against bright white-gold haze, no fill light. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -327,7 +327,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: سفینه از بالای دوربین عبور کند، سایه لحظه‌ای روی زمین.
 CAMERA: تیلت کوتاه رو به بالا. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -352,7 +352,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دیوار غبار از چپ به راست پیش بیاید و لایه‌لایه منظره را بپوشاند.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: near-silhouette against bright white-gold haze, no fill light. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -377,7 +377,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: سر بعد از عبور غبار ناگهان به سمت بلندی خجسته بچرخد.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -402,7 +402,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: او دوربین دوچشمی را به چشم نگه دارد.
 CAMERA: حرکت بسیار کوتاه به چپ. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: شنل به باد Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -427,7 +427,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: ماشین سرش را به سمت لنز بچرخاند.
 CAMERA: ثابت با لرزش بسیار کم دست. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: near-silhouette against bright white-gold haze, no fill light. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -452,7 +452,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دست‌ها آرام دوربین را پایین بیاورند.
 CAMERA: تغییر فوکوس از عدسی به چشم. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -477,7 +477,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: پلک کوتاه، نفس روی پارچه.
 CAMERA: کاملاً ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -503,7 +503,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: کشف کامل جغرافیا در یک حرکت، نه کات‌های بی‌ربط.
 CAMERA: کرین آرام رو به بالا و عقب. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -528,7 +528,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دست تا مچ وارد آب شود.
 CAMERA: دالی کوتاه موازی سطح. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: small surface ripples and droplets move naturally; fine open-air dust crosses frame-left to frame-right in the distant background.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -553,7 +553,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: سه قطره جدا شوند و به آب برگردند.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: small surface ripples and droplets move naturally; fine open-air dust crosses frame-left to frame-right in the distant background.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -578,7 +578,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: نگاه از قطره به ساختمان منتقل شود.
 CAMERA: دالی بسیار کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: small surface ripples and droplets move naturally; fine open-air dust crosses frame-left to frame-right in the distant background.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -603,7 +603,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: موج تصویر برج را بشکند، برج واقعی در پس‌زمینه خارج فوکوس.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: small surface ripples and droplets move naturally; fine open-air dust crosses frame-left to frame-right in the distant background.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -628,7 +628,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: او بدون حرکت بزرگ، از بالا وضعیت را زیر نظر بگیرد.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: small surface ripples and droplets move naturally; fine open-air dust crosses frame-left to frame-right in the distant background.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -653,7 +653,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دیالوگ «این رود... قبلاً آب بود.».
 CAMERA: دالی بسیار آهسته. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: سجاد چشم از آب برندارد Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: small surface ripples and droplets move naturally; fine open-air dust crosses frame-left to frame-right in the distant background.
 LIGHTING stays: Rembrandt lighting with a small triangle of light on the shadow cheek, warm catchlight. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -678,7 +678,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: فقط خط سوم از پایین روشن شود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: چهار خط دیگر بدون تغییر Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: blue-hour ambient light with a last thin amber rim from the horizon. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -703,7 +703,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: کارت آهسته از جیب بیرون بیاید، هیچ شیء دیگر تغییر نکند.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -719,8 +719,8 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
 FRAME: 100mm macro پشت کارت؛ قلب کج کودکانه دقیقاً در مرکز. Make the composition immediately readable, with one dominant focal point, deliberate foreground/midground/background separation, clean negative space and physically plausible perspective. Preserve the stated screen direction and subject placement. Do not add a second camera angle, collage or reference-sheet panels.
 No human character appears unless the FRAME line explicitly names one.
-LOCATION: A narrow shallow rust-red mineral water channel in the fictional outer basin beside Bamiyan: dark wet gravel banks, iron-rich mineral crust, small realistic ripples and a faint tower reflection only when it is actually visible in the frame. The red reads as mineral sediment, never blood or lava. Keep the surrounding landscape softly out of focus for this close detail.
-LIGHTING: Rembrandt lighting with a small triangle of light on the shadow cheek, warm catchlight. Keep the direction, contrast and colour temperature consistent with the shot card and adjacent shots.
+LOCATION: The edge of the shallow rust-red mineral channel in the outer Bamiyan basin. The dark water and iron-rich mineral crust are only a soft out-of-focus background; this macro frame is dominated by the card and thumb, not by architecture.
+LIGHTING: a narrow warm grazing side light reveals the smoked glass edge, copper border and wax-like heart drawing, with deep falloff into darkness. Keep the macro surface reflections controlled.
 PROPS AND CONTINUITY: Preserve only these specifically named elements where they agree with the shot card: one card, one thumb. Keep all recurring objects at their established scale, shape, colour and screen position. The exterior citadel always has exactly five continuous horizontal amber-red light channels. The suspended mechanical mind always has exactly three supported concentric rings; do not confuse the two counts. The white archive always has eight integrated structural fins and no classical columns. On exterior shots, windblown dust travels from frame-left to frame-right, with natural density and visible layers rather than uniform fog.
 Do not invent extra people, machines, weapons, windows, columns, arches, rings, light bands, text, symbols or logos. No watermark, no captions, no duplicated limbs, no malformed hands. Respect all reference identities and the present-day Bamiyan site; the Buddha niches are empty.
 
@@ -728,7 +728,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: انگشت شست لبهٔ کارت را لمس کند.
 CAMERA: rack focus بسیار کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: Rembrandt lighting with a small triangle of light on the shadow cheek, warm catchlight. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -753,7 +753,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دیالوگ دقیق: «هنوز نمی‌گویی حکم چیست؟».
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: یک ابروی خجسته کمی بالا برود Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: Rembrandt lighting with a small triangle of light on the shadow cheek, warm catchlight. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -778,7 +778,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: جواب سجاد با مکث.
 CAMERA: دالی کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: نگاه به کارت، سپس به خجسته Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: Rembrandt lighting with a small triangle of light on the shadow cheek, warm catchlight. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -803,7 +803,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: چراغ چشم‌ها ردیف‌وار روشن شوند.
 CAMERA: ریل جانبی بسیار آرام. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: blue-hour ambient light with a last thin amber rim from the horizon. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -828,7 +828,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: نگاه هر سه به یک جهت قفل شود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -853,7 +853,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: یک قدم، بدون لرزش غیرواقعی زمین.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: near-silhouette against bright white-gold haze, no fill light. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -879,7 +879,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: فرمانده یک قدم جلو بیاید.
 CAMERA: تیلت کنترل‌شده از سلاح دست راست تا سر. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: شنل فقط با باد حرکت کند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -904,7 +904,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: تفنگ از زمین بلند شود، لوله رو به پایین بماند.
 CAMERA: تعقیب ۲۰ سانتی‌متری دست. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -929,7 +929,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: انگشت او مرمی یگانه را می‌چرخاند.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: هیچ مرمی دوم دیده نشود Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -954,7 +954,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: باد ذرات شن را میان دو صورت عبور دهد.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -979,7 +979,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: او قبل از حرف زدن مکث کند.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1004,7 +1004,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: «اگر برنگشتم... به او بگو نترسیدم.».
 CAMERA: دالی بسیار آهسته. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: Rembrandt lighting with a small triangle of light on the shadow cheek, warm catchlight. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1029,7 +1029,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دست روی جیب بماند، کارت بیرون نیاید.
 CAMERA: rack focus از دست به بافت پارچه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1054,7 +1054,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: «خودت برایش دروغ بگو. من بلد نیستم.».
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: Rembrandt lighting with a small triangle of light on the shadow cheek, warm catchlight. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1079,7 +1079,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: یک لبخند کوتاه.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: نگاه پایین بیفتد Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1105,7 +1105,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: خجسته یک بار برگردد.
 CAMERA: کرین آرام بالا. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: سجاد دیرتر برگردد;  هر دو در پایان از هم دور شوند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: near-silhouette against bright white-gold haze, no fill light. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1130,7 +1130,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: فقط خط چهارم روشن شود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: آژیر هنوز کوتاه و دور Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: blue-hour ambient light with a last thin amber rim from the horizon. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1154,7 +1154,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: سه حلقهٔ مغز بچرخند.
 CAMERA: کرین بسیار آرام رو به پایین. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: هسته ثابت بماند;  صدای «احتمال پیروزی شما: صفر» Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the three mechanical rings rotate slowly on their fixed axis; subtle reflections and a few suspended particles move in the air; the core and support gantry remain stable.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1179,7 +1179,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: مخزن ثابت و متصل به دو لوله.
 CAMERA: دالی کوتاه به سوی شیر مخزن. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: هیچ تانک دوم نباشد Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1204,7 +1204,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: مرمی داخل شود و bolt یک بار بسته شود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1229,7 +1229,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: چشم روی هدف قفل شود، پلک نزند.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1254,7 +1254,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: فقط لرزش بسیار جزئی تنفس، بدون نشانه‌گیر دیجیتال یا نوشته.
 CAMERA: کاملاً ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: near-silhouette against bright white-gold haze, no fill light. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1279,7 +1279,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: «یک گلوله... یک صبح.» سپس بازدم آهسته.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1304,7 +1304,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: مخزن منفجر شود.
 CAMERA: ثابت و محکم. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: ستون آتش کوتاه و سنگین بالا رود، موج گردوخاک روی زمین حرکت کند;  ساختمان آسیب نبیند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: low-key, orange fire as the only key light, flickering, black shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1329,7 +1329,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: هر سه سر را در یک لحظه به سمت آتش بچرخانند.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: low-key, orange fire as the only key light, flickering, black shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1338,14 +1338,14 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: running sand, drums
 عکس سینمایی (cine_050.jpg): نمای عمودی از بالا با هندسهٔ واضح برای 24mm top-down عمودی,  سجاد یک نقطهٔ کوچک در زمین روشن، سایهٔ بلند و مسیر مستقیم تا دیوار با ضدنور ساعت طلایی؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: overhead top-down tiny runner and long shadow overhead on pale gravel natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_sajad.png ← loc_outer_basin.png ← loc_citadel_approach.png ← cine_050.jpg
+آپلود در عکس‌ساز: ref_sajad.png ← kit_sajad.png ← loc_outer_basin.png ← cine_050.jpg
 آپلود در Vids: shot050.png + ref_sajad.png + loc_outer_basin.png | بساز 5 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
 FRAME: 24mm top-down عمودی؛ سجاد یک نقطهٔ کوچک در زمین روشن، سایهٔ بلند و مسیر مستقیم تا دیوار. Make the composition immediately readable, with one dominant focal point, deliberate foreground/midground/background separation, clean negative space and physically plausible perspective. Preserve the stated screen direction and subject placement. Do not add a second camera angle, collage or reference-sheet panels.
 SAJAD: use the exact approved Sajad identity reference; preserve his real face, facial proportions, dark eyes, hair, moustache and short beard without beautification or redesign. Keep his dark weathered armoured desert suit, brown scarf, floor-length khaki hooded cape, shoulder radio, left-hip satchel and heart-card pocket. The angular rifle appears only when the shot card names it. Preserve the thin dark breathing tube from behind the RIGHT ear across the right cheek to the small clip beneath the nose.
-LOCATION: The same colossal square-plan black data citadel, 210 metres tall and 160 metres wide, flat roof, subtly chamfered corners, slightly inward-sloping uninterrupted matte-black basalt-ceramic faces, exactly five continuous amber-red horizontal light channels and one centred 18-metre recessed entrance. Its broad black basalt apron meets the gravel plain. No windows, arches, domes, classical columns or extra towers.
+LOCATION: The fictional future outer basin beside Bamiyan Valley: a high-altitude dry alluvial basin of pale mineral gravel, hard wind-carved ridges, occasional crescent drifts inspired by Central Asian steppe deserts, distant weathered Bamiyan cliffs and Hindu Kush layers, and natural dust moving in a consistent direction. This is not an endless Arabian dune sea.
 LIGHTING: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Keep the direction, contrast and colour temperature consistent with the shot card and adjacent shots.
 PROPS AND CONTINUITY: Preserve only these specifically named elements where they agree with the shot card: rifle in both hands. Keep all recurring objects at their established scale, shape, colour and screen position. The exterior citadel always has exactly five continuous horizontal amber-red light channels. The suspended mechanical mind always has exactly three supported concentric rings; do not confuse the two counts. The white archive always has eight integrated structural fins and no classical columns. On exterior shots, windblown dust travels from frame-left to frame-right, with natural density and visible layers rather than uniform fog.
 Do not invent extra people, machines, weapons, windows, columns, arches, rings, light bands, text, symbols or logos. No watermark, no captions, no duplicated limbs, no malformed hands. Respect all reference identities and the present-day Bamiyan site; the Buddha niches are empty.
@@ -1354,7 +1354,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: سجاد می‌دود، شن پشت پایش خط می‌سازد.
 CAMERA: دوربین overhead همراه با حرکت کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1379,7 +1379,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: او به دیوار پناه می‌گیرد.
 CAMERA: تعقیب جانبی کوتاه و سپس توقف. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: رادیو: «برو.» Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1404,7 +1404,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: فرمانده به انفجار نگاه نمی‌کند.
 CAMERA: دالی بسیار کوتاه به عقب. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: آرام سرش را به سمت دروازه برمی‌گرداند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1429,7 +1429,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: چند دریچهٔ کوچک در لبهٔ بام باز شوند و droneها بیرون بیایند.
 CAMERA: تیلت رو به بالا. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: پنج خط نور ثابت بماند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: low-key, orange fire as the only key light, flickering, black shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1445,7 +1445,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
 FRAME: نمای POV حسگر drone؛ خجسته کوچک در مرکز پشته، یک مربع قرمز باریک روی او قفل شود، بدون HUD متنی. Make the composition immediately readable, with one dominant focal point, deliberate foreground/midground/background separation, clean negative space and physically plausible perspective. Preserve the stated screen direction and subject placement. Do not add a second camera angle, collage or reference-sheet panels.
 No human character appears unless the FRAME line explicitly names one.
-LOCATION: The same colossal square-plan black data citadel, 210 metres tall and 160 metres wide, flat roof, subtly chamfered corners, slightly inward-sloping uninterrupted matte-black basalt-ceramic faces, exactly five continuous amber-red horizontal light channels and one centred 18-metre recessed entrance. Its broad black basalt apron meets the gravel plain. No windows, arches, domes, classical columns or extra towers.
+LOCATION: The fictional future outer basin beside Bamiyan Valley: a high-altitude dry alluvial basin of pale mineral gravel, hard wind-carved ridges, occasional crescent drifts inspired by Central Asian steppe deserts, distant weathered Bamiyan cliffs and Hindu Kush layers, and natural dust moving in a consistent direction. This is not an endless Arabian dune sea.
 LIGHTING: single red practical light from the machine as key, cool fill. Keep the direction, contrast and colour temperature consistent with the shot card and adjacent shots.
 PROPS AND CONTINUITY: Preserve only these specifically named elements where they agree with the shot card: no text or interface. Keep all recurring objects at their established scale, shape, colour and screen position. The exterior citadel always has exactly five continuous horizontal amber-red light channels. The suspended mechanical mind always has exactly three supported concentric rings; do not confuse the two counts. The white archive always has eight integrated structural fins and no classical columns. On exterior shots, windblown dust travels from frame-left to frame-right, with natural density and visible layers rather than uniform fog.
 Do not invent extra people, machines, weapons, windows, columns, arches, rings, light bands, text, symbols or logos. No watermark, no captions, no duplicated limbs, no malformed hands. Respect all reference identities and the present-day Bamiyan site; the Buddha niches are empty.
@@ -1454,7 +1454,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: چشم drone از amber به red تغییر کند.
 CAMERA: حرکت کوتاه رو به جلو. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1463,14 +1463,14 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: blast, ear ringing
 عکس سینمایی (cine_055.jpg): ماکرو دقیق با فوکوس محدود و عمق میدان کم برای 35mm medium action,  خجسته در سمت راست قاب، انفجار در دوردست چپ با نور آتش؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: macro close-up veiled sniper diving away from ground blast firelight cinematic film still reference
-آپلود در عکس‌ساز: ref_khojasta.png ← loc_outer_basin.png ← loc_citadel_approach.png ← cine_055.jpg
-آپلود در Vids: shot055.png + ref_khojasta.png + loc_outer_basin.png | بساز 5 ثانیه
+آپلود در عکس‌ساز: ref_khojasta.png ← kit_khojasta.png ← loc_outer_basin.png ← cine_055.jpg
+آپلود در Vids: shot055.png + ref_khojasta.png + kit_khojasta.png | بساز 5 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
 FRAME: 35mm medium action؛ خجسته در سمت راست قاب، انفجار در دوردست چپ. Make the composition immediately readable, with one dominant focal point, deliberate foreground/midground/background separation, clean negative space and physically plausible perspective. Preserve the stated screen direction and subject placement. Do not add a second camera angle, collage or reference-sheet panels.
 KHOJASTA: use the exact approved Khojasta identity reference; preserve her real face, hair bun, dark eyes and proportions, with no beautification or redesign. Keep her dark weathered armoured desert suit, sand scarf, ankle-length rust-red hooded cloak, shoulder radio and chest binoculars. Her long sand-coloured sniper rifle appears only when named. No earrings. Preserve the thin dark breathing tube from behind the RIGHT ear across the right cheek to the small clip beneath the nose.
-LOCATION: The same colossal square-plan black data citadel, 210 metres tall and 160 metres wide, flat roof, subtly chamfered corners, slightly inward-sloping uninterrupted matte-black basalt-ceramic faces, exactly five continuous amber-red horizontal light channels and one centred 18-metre recessed entrance. Its broad black basalt apron meets the gravel plain. No windows, arches, domes, classical columns or extra towers.
+LOCATION: The fictional future outer basin beside Bamiyan Valley: a high-altitude dry alluvial basin of pale mineral gravel, hard wind-carved ridges, occasional crescent drifts inspired by Central Asian steppe deserts, distant weathered Bamiyan cliffs and Hindu Kush layers, and natural dust moving in a consistent direction. This is not an endless Arabian dune sea.
 LIGHTING: low-key, orange fire as the only key light, flickering, black shadows. Keep the direction, contrast and colour temperature consistent with the shot card and adjacent shots.
 PROPS AND CONTINUITY: Preserve only these specifically named elements where they agree with the shot card: rifle in right hand. Keep all recurring objects at their established scale, shape, colour and screen position. The exterior citadel always has exactly five continuous horizontal amber-red light channels. The suspended mechanical mind always has exactly three supported concentric rings; do not confuse the two counts. The white archive always has eight integrated structural fins and no classical columns. On exterior shots, windblown dust travels from frame-left to frame-right, with natural density and visible layers rather than uniform fog.
 Do not invent extra people, machines, weapons, windows, columns, arches, rings, light bands, text, symbols or logos. No watermark, no captions, no duplicated limbs, no malformed hands. Respect all reference identities and the present-day Bamiyan site; the Buddha niches are empty.
@@ -1479,7 +1479,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: او به چپ خود را کنار بکشد.
 CAMERA: handheld کنترل‌شده، فقط یک حرکت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: موج خاک از جای قبلی‌اش عبور کند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: low-key, orange fire as the only key light, flickering, black shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1488,14 +1488,14 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 صدا: sfx: marching metal thunder
 عکس سینمایی (cine_056.jpg): نمای تله‌فوتو فشرده با لایه‌های عمقی برای 135mm تله‌فوتو,  لشکر در سه ردیف فشرده از پس گردوخاک به سمت بلندی حرکت کند با سیلوئت در غبار؛ فقط قاب، ارتفاع دوربین، فاصلهٔ کانونی و جهت نور را مرجع بگیر
 جستجو: compressed telephoto cinematic frame dense machine army advancing through dust telephoto natural cinematic lighting cinematic film still reference
-آپلود در عکس‌ساز: ref_machine.png ← loc_outer_basin.png ← loc_citadel_approach.png ← cine_056.jpg
+آپلود در عکس‌ساز: ref_machine.png ← loc_outer_basin.png ← cine_056.jpg
 آپلود در Vids: shot056.png + ref_machine.png + loc_outer_basin.png | بساز 5 ثانیه
 
 پرامپت عکس:
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
 FRAME: 135mm تله‌فوتو؛ لشکر در سه ردیف فشرده از پس گردوخاک به سمت بلندی حرکت کند. Make the composition immediately readable, with one dominant focal point, deliberate foreground/midground/background separation, clean negative space and physically plausible perspective. Preserve the stated screen direction and subject placement. Do not add a second camera angle, collage or reference-sheet panels.
 MACHINE SOLDIERS: same approved machine family in every shot: human-proportioned dark gunmetal endoskeleton, bare metal skull with deep eye sockets and metal teeth, exposed spine and pistons, angular graphite chest and shoulder plates, two legs and five-fingered hands. No organic skin.
-LOCATION: The same colossal square-plan black data citadel, 210 metres tall and 160 metres wide, flat roof, subtly chamfered corners, slightly inward-sloping uninterrupted matte-black basalt-ceramic faces, exactly five continuous amber-red horizontal light channels and one centred 18-metre recessed entrance. Its broad black basalt apron meets the gravel plain. No windows, arches, domes, classical columns or extra towers.
+LOCATION: The fictional future outer basin beside Bamiyan Valley: a high-altitude dry alluvial basin of pale mineral gravel, hard wind-carved ridges, occasional crescent drifts inspired by Central Asian steppe deserts, distant weathered Bamiyan cliffs and Hindu Kush layers, and natural dust moving in a consistent direction. This is not an endless Arabian dune sea.
 LIGHTING: near-silhouette against bright white-gold haze, no fill light. Keep the direction, contrast and colour temperature consistent with the shot card and adjacent shots.
 PROPS AND CONTINUITY: Preserve only these specifically named elements where they agree with the shot card: rifles in both hands, not firing. Keep all recurring objects at their established scale, shape, colour and screen position. The exterior citadel always has exactly five continuous horizontal amber-red light channels. The suspended mechanical mind always has exactly three supported concentric rings; do not confuse the two counts. The white archive always has eight integrated structural fins and no classical columns. On exterior shots, windblown dust travels from frame-left to frame-right, with natural density and visible layers rather than uniform fog.
 Do not invent extra people, machines, weapons, windows, columns, arches, rings, light bands, text, symbols or logos. No watermark, no captions, no duplicated limbs, no malformed hands. Respect all reference identities and the present-day Bamiyan site; the Buddha niches are empty.
@@ -1504,7 +1504,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: موج دویدن ماشین‌ها در عمق قاب نزدیک شود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: near-silhouette against bright white-gold haze, no fill light. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1529,7 +1529,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دروازهٔ مستطیلی بسته شود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: صدای جنگ ناگهان قطع شود Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1554,7 +1554,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: سجاد کوچک از دروازه وارد شود.
 CAMERA: کرین آرام رو به بالا. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: مقیاس معماری واضح Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1579,7 +1579,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: انعکاس کپسول‌ها روی آب دو سانتی‌متری بلغزد.
 CAMERA: حرکت جانبی یکنواخت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1604,7 +1604,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: موج‌ها برخلاف انتظار به طرف انگشتان بازگردند.
 CAMERA: دالی ۱۰ سانتی‌متری. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1629,7 +1629,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: سرگیجه از انعکاس و شکست نور، نه تغییر شکل ساختمان.
 CAMERA: حرکت بسیار کم جانبی. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1654,7 +1654,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: صدا خفه و بازتاب‌ها لرزان.
 CAMERA: تیلت چند درجه‌ای. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: خود معماری ثابت بماند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1679,7 +1679,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: سجاد کارت را هنوز بیرون نکشد.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1704,7 +1704,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: صدای «سجاااااد!» با پژواک رادیویی.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: صدای او روی نمای بعدی ادامه یابد Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: low-key, orange fire as the only key light, flickering, black shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1730,7 +1730,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: فرمانده یک قدم به فضای باز بیاید.
 CAMERA: rack focus از سجاد به فرمانده. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1756,7 +1756,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: ضربه سجاد را به پهلو در آب بیندازد.
 CAMERA: دوربین ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: یک پاشش بزرگ و قابل‌فهم Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1781,7 +1781,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: برخاستن، یک شلیک، سپس دویدن از چپ به راست.
 CAMERA: handheld محدود و کنترل‌شده. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1806,7 +1806,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: فرمانده از جای خود می‌جهد و دقیقاً در محل قبلی سجاد فرود می‌آید.
 CAMERA: تیلت کوتاه همراه جهش. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1831,7 +1831,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: فقط موج و چند قطره.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: سجاد خارج قاب Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1856,7 +1856,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: نور سرخ چشم یک بار شدت بگیرد.
 CAMERA: دالی ۵ سانتی‌متری. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1881,7 +1881,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: او لغزش کوتاه کند اما از پا نیفتد.
 CAMERA: ریل جانبی. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1907,7 +1907,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دو دشمن برای یک لحظه به هم نگاه کنند.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1933,7 +1933,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: حلقهٔ دشمن یک قدم تنگ‌تر شود.
 CAMERA: کاملاً عمودی و ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: low-key, orange fire as the only key light, flickering, black shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1958,7 +1958,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 7-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: «به من فکر نکن! به صبحی فکر کن که او بیدار می‌شود. برو!» صدایش بشکند ولی فریاد اغراق‌آمیز نباشد.
 CAMERA: دالی کوتاه و آرام. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: low-key, orange fire as the only key light, flickering, black shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -1983,7 +1983,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: گیجی از نگاهش برود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: چشم‌ها ناگهان تصمیم بگیرند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: hard low side key light, deep shadow on the other half of the face, contrast 8:1. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2008,7 +2008,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: آب از دو طرف پاها بلند شود.
 CAMERA: همراه حرکت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: هیچ کپسولی نشکند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2033,7 +2033,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: شنل پشت سر باز شود و بدن از سطح بگذرد.
 CAMERA: کرین رو به پایین تا سطح آب. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: کات روی ورود به زیر آب Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the surface breaks around the diver, bubbles trail upward and the cape opens with believable water resistance.
 LIGHTING stays: moving caustic patterns and volumetric light shafts through turquoise-black water. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2058,7 +2058,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: حباب‌ها بالا بروند، شنل در آب باز شود.
 CAMERA: کرین آهسته رو به پایین. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: moving caustic patterns and volumetric light shafts through turquoise-black water. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2083,7 +2083,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: صدای مغز: «احتمال پیروزی شما: صفر.».
 CAMERA: تیلت بسیار آرام به بالا. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: moving caustic patterns and volumetric light shafts through turquoise-black water. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2108,7 +2108,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: نگاه از مغز به شیار کارت پایین قاب منتقل شود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Subtle water particles and realistic reflections move naturally. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: moving caustic patterns and volumetric light shafts through turquoise-black water. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2133,7 +2133,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: کارت در آب صاف بماند.
 CAMERA: دالی بسیار کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: طرح قلب تغییر نکند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: moving caustic patterns and volumetric light shafts through turquoise-black water. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2158,7 +2158,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: کارت تا انتها وارد شود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: قلب سرخ روشن شود Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: moving caustic patterns and volumetric light shafts through turquoise-black water. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2183,7 +2183,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: فرمانده نشانه می‌رود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: سطح آب نور سرخ را می‌شکند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2208,7 +2208,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: چشم‌ها بسته بمانند، نفس کوتاه.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: low-key, orange fire as the only key light, flickering, black shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2233,7 +2233,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: آخرین میلی‌متر حرکت کارت.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: حباب کوچک رها شود Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: moving caustic patterns and volumetric light shafts through turquoise-black water. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2258,7 +2258,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: فقط خط پنجم روشن شود، سپس نور ثابت بماند.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2283,7 +2283,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: همه‌چیز در یک لحظه منجمد شود.
 CAMERA: کاملاً ثابت و متقارن. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: بدون انفجار نوری یا جلوهٔ جادویی اضافی Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: blue-hour ambient light with a last thin amber rim from the horizon. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2308,7 +2308,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: انگشت به دانه نزدیک شود ولی از آن عبور نکند.
 CAMERA: rack focus کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2333,7 +2333,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: لبخند در میان اشک شکل بگیرد.
 CAMERA: دالی بسیار کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2358,7 +2358,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: یک نفس عمیق.
 CAMERA: کرین کوتاه رو به بالا. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: آب از صورت و شنل بچکد Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2383,7 +2383,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: یک سوسوی کوتاه.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: سپس مکث Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2408,7 +2408,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: «اگر دستم را بردارم، دوباره بیدار می‌شوند.».
 CAMERA: دالی بسیار آهسته. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2433,7 +2433,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: «تمام شد. بیا بیرون.».
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2458,7 +2458,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: صدای رادیو دور شود.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: هیچ حرکت دروازه رخ ندهد Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: the thin floor-water layer produces restrained ripples and coherent reflections; the sealed hall remains still, with no wind or exterior dust.
 LIGHTING stays: cold high-key soft top light from a skylight, mirror bounce from water, almost no shadow. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2483,7 +2483,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دست کارت را نگه دارد.
 CAMERA: دالی کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: کارت بالا نیاید Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: moving caustic patterns and volumetric light shafts through turquoise-black water. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2508,7 +2508,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: «این بار... تو برایش دروغ بگو.» صدای رادیویی خفه.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: moving caustic patterns and volumetric light shafts through turquoise-black water. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2533,7 +2533,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: لب‌ها بلرزند، اما حرف نزند.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: golden-hour backlight, strong rim light, soft warm sand bounce, long shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2558,7 +2558,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 4-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: نور قلب تمام قاب را سفید/سرخ کند.
 CAMERA: دالی به عقب بسیار کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: match cut به نمای بیرونی Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: bubbles rise naturally, suspended particles drift slowly, cape fabric follows water resistance and underwater caustics remain physically coherent.
 LIGHTING stays: single red practical light from the machine as key, cool fill. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2583,7 +2583,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 7-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: ساختمان از هسته به داخل فروبریزد.
 CAMERA: ثابت و محکم. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: سپس موج گردوخاک روی زمین گسترش یابد;  ستون آتش کوتاه از محل فروپاشی بالا رود;  آثار تاریخی سالم بمانند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: low-key, orange fire as the only key light, flickering, black shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2608,7 +2608,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: او ایستاده بماند.
 CAMERA: دالی بسیار کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: هنوز زانو نزند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: low-key, orange fire as the only key light, flickering, black shadows. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2633,7 +2633,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: دست کودک انگشتان او را بگیرد.
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: blue-hour ambient light with a last thin amber rim from the horizon. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2649,7 +2649,7 @@ CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weap
 Create ONE photorealistic live-action frame from an original epic science-fiction feature film. Final image is 2.39:1 scope; if the generator outputs 16:9, keep every essential face, hand, prop and action inside the central 2.39:1 safe area. Large-format cinema photography, realistic lens perspective, natural dynamic range, detailed practical materials, restrained film grain, no plastic CGI finish. Use attached character references only for exact identity and costume, attached location references only to lock the same geography and architecture, and attached prop sheets only to lock the exact object design. The cinematic still reference may guide framing, lens feel, camera height and light direction only; never copy its people, costume, props or architecture.
 FRAME: 100mm macro کارت کاغذی در دست کودک؛ قلب سرخ کج با مداد رنگی، بدون نوشته. Make the composition immediately readable, with one dominant focal point, deliberate foreground/midground/background separation, clean negative space and physically plausible perspective. Preserve the stated screen direction and subject placement. Do not add a second camera angle, collage or reference-sheet panels.
 No human character appears unless the FRAME line explicitly names one.
-LOCATION: Authentic Bamiyan Valley in central Afghanistan: weathered tan conglomerate cliffs, the two enormous EMPTY Buddha niches and smaller cave openings, distant rugged Hindu Kush layers, sparse irrigated land near the river and dry alluvial gravel flats. The historic statues are absent; never reconstruct intact statues.
+LOCATION: A soft, unidentifiable blue-hour outdoor background only; the frame is a macro of the child's hand and small off-white paper card. No recognizable building or statue is visible in this shot.
 LIGHTING: blue-hour ambient light with a last thin amber rim from the horizon. Keep the direction, contrast and colour temperature consistent with the shot card and adjacent shots.
 PROPS AND CONTINUITY: Preserve only these specifically named elements where they agree with the shot card: one paper card. Keep all recurring objects at their established scale, shape, colour and screen position. The exterior citadel always has exactly five continuous horizontal amber-red light channels. The suspended mechanical mind always has exactly three supported concentric rings; do not confuse the two counts. The white archive always has eight integrated structural fins and no classical columns. On exterior shots, windblown dust travels from frame-left to frame-right, with natural density and visible layers rather than uniform fog.
 Do not invent extra people, machines, weapons, windows, columns, arches, rings, light bands, text, symbols or logos. No watermark, no captions, no duplicated limbs, no malformed hands. Respect all reference identities and the present-day Bamiyan site; the Buddha niches are empty.
@@ -2658,7 +2658,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 5-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: کاغذ در باد بسیار آرام بجنبد.
 CAMERA: rack focus کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: blue-hour ambient light with a last thin amber rim from the horizon. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2683,7 +2683,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: صدای کودک: «بابا ترسیده بود؟».
 CAMERA: دالی کوتاه. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: خجسته نگاهش را از دود به کودک برگرداند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: blue-hour ambient light with a last thin amber rim from the horizon. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2708,7 +2708,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 7-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: پس از مکث طولانی فقط بگوید «نه.».
 CAMERA: ثابت. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: Fine windblown dust moves from frame-left to frame-right; cloth moves only if visible. Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: blue-hour ambient light with a last thin amber rim from the horizon. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2733,7 +2733,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 7-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: زانو زدن فقط پس از «نه».
 CAMERA: کرین آرام رو به پایین. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: کودک در قاب از پشت و کوچک بماند Exterior dust and fabric move consistently from frame-left to frame-right. Underwater particles and bubbles rise naturally; water reflections and caustics remain physically coherent.
+ENVIRONMENT MOTION: wind carries fine dust from frame-left to frame-right; loose grains stream close to the ground, cloth reacts naturally, and any smoke follows the same wind direction.
 LIGHTING stays: blue-hour ambient light with a last thin amber rim from the horizon. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
@@ -2758,7 +2758,7 @@ Do not invent extra people, machines, weapons, windows, columns, arches, rings, 
 Animate the attached shot image as the exact first frame. Create one continuous 6-second live-action cinematic shot, with motion beginning naturally within the first half-second. Do not cut to another angle and do not redesign the first frame.
 SUBJECT ACTION: قلب یک بار بتپد.
 CAMERA: بدون حرکت دوربین. Use a physically plausible, smooth move at the specified speed; no digital zoom and no unnecessary shake.
-ENVIRONMENT MOTION: no dust, no wind, no particles; only the heart performs one single pulse.
+ENVIRONMENT MOTION: no dust, wind, particles or background movement; only the heart performs one single pulse.
 LIGHTING stays: blue-hour ambient light with a last thin amber rim from the horizon. Do not change exposure, time of day, colour palette or light direction during the shot.
 CONTINUITY: preserve exact faces, body proportions, costumes, prop designs, weapon count, card design, number of machines, number of light channels, number of mechanical rings, architecture, screen direction and relative positions. Nothing appears, disappears, duplicates or changes shape unless the stated action explicitly requires it. No morphing, no extra figures, no text, no logo. The final frame must be stable and cuttable into the next numbered shot. Lips move only when the shot contains spoken dialogue.
 
