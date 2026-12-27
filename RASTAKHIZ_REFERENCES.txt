@@ -1,0 +1,159 @@
+رستاخیز — همهٔ مرجع‌ها
+
+آنچه ساخته‌ای: ref_sajad (و کلوزآپ و بغل و پشت)، ref_khojasta، ref_machine.
+بهترین تمام‌قد و بهترین کلوزآپ هر کدام را با این نام‌ها ذخیره کن:
+ref_sajad.png ، ref_sajad_face.png ، ref_khojasta.png ، ref_khojasta_face.png ، ref_machine.png
+
+ترتیب ساخت: ۱) سلاح‌ها  ۲) وسایل  ۳) برگهٔ تجهیزات  ۴) فرمانده  ۵) سفینه و مکان‌ها
+
+================ ۱) سلاح‌ها (عکس تفنگ دلخواه خودت را ضمیمه کن) ================
+
+---- prop_rifle.png ----
+ضمیمه: عکس تفنگی که برای خودت می‌خواهی
+پرامپت:
+Reference sheet of ONE object in one image: side view, opposite side, front, top, and one close detail. Attached image 1 is my weapon reference: copy its shape, parts, proportions and colours faithfully. A science-fiction film rifle carried by the hero. Photorealistic practical film prop or costume, real worn materials, fine scratches and sand dust, soft studio light, plain sand-grey backdrop, identical object in every view, no text, no labels, no logo, no watermark.
+
+---- prop_sniper.png ----
+ضمیمه: عکس تک‌تیرانداز برای خجسته
+پرامپت:
+Reference sheet of ONE object in one image: side view, opposite side, front, top, and one close detail. Attached image 1 is my weapon reference: copy its shape, parts, proportions and colours faithfully. A long sniper rifle with scope, bolt handle and folding bipod. Photorealistic practical film prop or costume, real worn materials, fine scratches and sand dust, soft studio light, plain sand-grey backdrop, identical object in every view, no text, no labels, no logo, no watermark.
+
+---- prop_machine_rifle.png ----
+ضمیمه: عکس سلاح ماشین‌ها
+پرامپت:
+Reference sheet of ONE object in one image: side view, opposite side, front, top, and one close detail. Attached image 1 is my weapon reference: copy its shape, parts, proportions and colours faithfully. Heavy dark gunmetal weapon sized for a 2.2 m machine soldier. Photorealistic practical film prop or costume, real worn materials, fine scratches and sand dust, soft studio light, plain sand-grey backdrop, identical object in every view, no text, no labels, no logo, no watermark.
+
+================ ۲) وسایل ================
+
+---- prop_binoculars.png ----
+ضمیمه: بدون عکس یا عکس دلخواه
+پرامپت:
+Reference sheet of ONE object in one image: side view, opposite side, front, top, and one close detail. Compact rugged black military binoculars with rubber armour, amber-coated lenses, short woven strap. Photorealistic practical film prop or costume, real worn materials, fine scratches and sand dust, soft studio light, plain sand-grey backdrop, identical object in every view, no text, no labels, no logo, no watermark.
+
+---- prop_radio.png ----
+ضمیمه: بدون عکس
+پرامپت:
+Reference sheet of ONE object in one image: side view, opposite side, front, top, and one close detail. A small rugged shoulder radio with one short antenna, one round knob, a coiled cable and a clip. Photorealistic practical film prop or costume, real worn materials, fine scratches and sand dust, soft studio light, plain sand-grey backdrop, identical object in every view, no text, no labels, no logo, no watermark.
+
+---- prop_computer.png ----
+ضمیمه: بدون عکس
+پرامپت:
+Reference sheet of ONE object in one image: closed, open, side with card slot, and the satchel. A rugged folding field computer, olive-grey, rubber corners, one thin card slot on the right side, with its canvas hip satchel. Photorealistic practical film prop or costume, real worn materials, fine scratches and sand dust, soft studio light, plain sand-grey backdrop, identical object in every view, no text, no labels, no logo, no watermark.
+
+---- ref_card.png ----
+ضمیمه: بدون عکس
+پرامپت:
+Reference sheet of ONE object in one image: front, back, edge, and held in a gloved hand. A playing-card sized plate of dark smoked glass with a thin copper circuit border and one glowing amber-red heart in the centre; the back shows a small crooked child-drawn heart. Photorealistic practical film prop or costume, real worn materials, fine scratches and sand dust, soft studio light, plain sand-grey backdrop, identical object in every view, no text, no labels, no logo, no watermark.
+
+---- prop_cape_sajad.png ----
+ضمیمه: بدون عکس
+پرامپت:
+Reference sheet of ONE object in one image: hung front, back, spread in wind, clasp detail. A floor-length weathered khaki hooded cape of coarse woven linen, frayed hem, stitched repairs, oval bronze clasp. Photorealistic practical film prop or costume, real worn materials, fine scratches and sand dust, soft studio light, plain sand-grey backdrop, identical object in every view, no text, no labels, no logo, no watermark.
+
+---- prop_cloak_khojasta.png ----
+ضمیمه: بدون عکس
+پرامپت:
+Reference sheet of ONE object in one image: hung front, back, spread in wind, pin detail. An ankle-length heavy rust-red hooded cloak, weighted hem, hand stitching, small round copper pin. Photorealistic practical film prop or costume, real worn materials, fine scratches and sand dust, soft studio light, plain sand-grey backdrop, identical object in every view, no text, no labels, no logo, no watermark.
+
+---- prop_round.png ----
+ضمیمه: بدون عکس
+پرامپت:
+Reference sheet of ONE object in one image: side, standing, in the loop, macro. A single long brass rifle round and a worn leather thigh loop that holds it. Photorealistic practical film prop or costume, real worn materials, fine scratches and sand dust, soft studio light, plain sand-grey backdrop, identical object in every view, no text, no labels, no logo, no watermark.
+
+================ ۳) برگهٔ تجهیزات (همین‌ها همراه مدل به سکانس می‌روند) ================
+
+---- kit_sajad.png ----
+ضمیمه: prop_rifle + prop_computer + prop_radio + ref_card + prop_cape_sajad
+پرامپت:
+Create one equipment layout photograph: all attached items neatly arranged on a plain sand-grey surface, seen from directly above, each item fully visible, separate, not overlapping, every design copied exactly from its attached reference. No person. No text.
+
+---- kit_khojasta.png ----
+ضمیمه: prop_sniper + prop_binoculars + prop_radio + prop_round + prop_cloak_khojasta
+پرامپت:
+Create one equipment layout photograph: all attached items neatly arranged on a plain sand-grey surface, seen from directly above, each item fully visible, separate, not overlapping, every design copied exactly from its attached reference. No person. No text.
+
+---- kit_both.png ----
+ضمیمه: kit_sajad + kit_khojasta
+پرامپت:
+Create one equipment layout photograph: all attached items neatly arranged on a plain sand-grey surface, seen from directly above, each item fully visible, separate, not overlapping, every design copied exactly from its attached reference. No person. No text. Sajad's items on the left half, Khojasta's items on the right half.
+
+آزمایش تجهیزات (یک بار، پیش از شات‌ها):
+ضمیمه: ref_sajad.png + kit_sajad.png
+پرامپت: Image 1 is the person: keep face, hair, body and suit exactly. Image 2 shows his equipment: dress him with these exact items, cape on shoulders, radio on the left shoulder, satchel on the left hip, card in a flat chest pocket, rifle held lowered in the right hand. Do not invent other gear. Full body, plain backdrop, photorealistic.
+همین را برای خجسته با kit_khojasta تکرار کن (تک‌تیرانداز روی پشت، دوربین روی سینه). اگر خوب شد، روش درست است.
+
+================ ۴) فرمانده ================
+
+---- ref_commander.png (تمام‌قد) ----
+ضمیمه: ۱) تمام‌قد ماشین  ۲) کلوزآپ جمجمهٔ ماشین
+پرامپت:
+The SAME commander: 3 m tall, the same skull-headed machine family as the soldiers, much broader shoulders, thick layered black-bronze plates, a low crest of thin blades running front to back on the skull, exposed spine and pistons, torn black cape, a heavy weapon built into the right forearm, empty left hand, restrained red glint deep in both eye sockets. Photorealistic full-scale practical prop, dark grey studio backdrop, controlled cinematic light, no text, no logo. Attached image 1 gives body construction and image 2 gives skull and metal finish. FULL BODY, three-quarter front view, head to feet completely visible, neutral powerful stance. One machine only.
+
+---- ref_commander_face.png (کلوزآپ) ----
+ضمیمه: ref_commander + کلوزآپ جمجمه
+پرامپت:
+The SAME commander: 3 m tall, the same skull-headed machine family as the soldiers, much broader shoulders, thick layered black-bronze plates, a low crest of thin blades running front to back on the skull, exposed spine and pistons, torn black cape, a heavy weapon built into the right forearm, empty left hand, restrained red glint deep in both eye sockets. Photorealistic full-scale practical prop, dark grey studio backdrop, controlled cinematic light, no text, no logo. Image 1 is the absolute design. HEAD AND SHOULDERS CLOSE-UP, slight three-quarter angle, crest, brow, teeth, jaw hinges and neck cables sharp. Change nothing in the design.
+
+---- ref_commander_back.png (پشت) ----
+ضمیمه: ref_commander + تصویر پشت ماشین
+پرامپت:
+The SAME commander: 3 m tall, the same skull-headed machine family as the soldiers, much broader shoulders, thick layered black-bronze plates, a low crest of thin blades running front to back on the skull, exposed spine and pistons, torn black cape, a heavy weapon built into the right forearm, empty left hand, restrained red glint deep in both eye sockets. Photorealistic full-scale practical prop, dark grey studio backdrop, controlled cinematic light, no text, no logo. Image 1 is the absolute design; image 2 shows the back construction of this machine family. FULL BODY REAR VIEW, head to feet, cape hanging from two back clasps and parted so the spine is visible. No new parts.
+
+---- ref_commander_side.png (بغل) ----
+ضمیمه: ref_commander + تصویر بغل ماشین
+پرامپت:
+The SAME commander: 3 m tall, the same skull-headed machine family as the soldiers, much broader shoulders, thick layered black-bronze plates, a low crest of thin blades running front to back on the skull, exposed spine and pistons, torn black cape, a heavy weapon built into the right forearm, empty left hand, restrained red glint deep in both eye sockets. Photorealistic full-scale practical prop, dark grey studio backdrop, controlled cinematic light, no text, no logo. Image 1 is the absolute design; image 2 shows the side construction. FULL BODY LEFT SIDE PROFILE, head to feet. Same proportions and plates. No new parts.
+
+================ ۵) سفینه و مکان‌ها ================
+
+---- ref_aircraft.png ----
+ضمیمه: عکس سفینهٔ دلخواه (فقط حس و مقیاس)
+پرامپت:
+Three views (side, front, underside) of one huge original crescent-shaped dark iron flying wing with four round downward thrusters and one thin amber light line. Do not copy the attached design or lettering. Photorealistic cinematic location or object plate for a desert science-fiction film, no people, no text, no logo.
+
+---- ref_fortress.png ----
+ضمیمه: عکس ساختمان سیاه (فقط حس و مقیاس)
+پرامپت:
+A colossal matte-black tapered tower about 300 m high with exactly five horizontal light rings and one tall narrow doorway, tiny machines at the base. Do not copy the attached architecture. Photorealistic cinematic location or object plate for a desert science-fiction film, no people, no text, no logo.
+
+---- ref_mind.png ----
+ضمیمه: عکس مغز (فقط حس فلز)
+پرامپت:
+A huge faceted black core inside slowly turning interlocking rings and thin blades, floating above water, front and three-quarter views. Do not copy the attached shape or lettering. Photorealistic cinematic location or object plate for a desert science-fiction film, no people, no text, no logo.
+
+---- prop_skull.png ----
+ضمیمه: بدون عکس
+پرامپت:
+One old dry weathered human skull half buried in pale sand, low side light, museum-dry bone, three angles. Photorealistic cinematic location or object plate for a desert science-fiction film, no people, no text, no logo.
+
+---- prop_fuel_tank.png ----
+ضمیمه: بدون عکس
+پرامپت:
+A huge rusted cylindrical fuel tank on steel legs beside a black wall. Photorealistic cinematic location or object plate for a desert science-fiction film, no people, no text, no logo.
+
+---- env_desert.png ----
+ضمیمه: قاب بیابانی سینمایی
+پرامپت:
+Immense desert with knife-sharp dune crests and fine wind ripples, golden-hour backlight, hazy distance. Photorealistic cinematic location or object plate for a desert science-fiction film, no people, no text, no logo.
+
+---- env_bones.png ----
+ضمیمه: اختیاری
+پرامپت:
+Desert battlefield plain with old dry bones and rusted scrap half buried, hanging dust, black tower far away. Photorealistic cinematic location or object plate for a desert science-fiction film, no people, no text, no logo.
+
+---- env_river.png ----
+ضمیمه: اختیاری
+پرامپت:
+A slow surreal river of deep crimson liquid between tall sand dunes, dark wet banks, black tower far away. Photorealistic cinematic location or object plate for a desert science-fiction film, no people, no text, no logo.
+
+---- env_hall.png ----
+ضمیمه: اختیاری
+پرامپت:
+A vast white hall of 30 m fluted marble columns in symmetry, standing glass capsules, 50 cm of clear mirror water on the floor. Photorealistic cinematic location or object plate for a desert science-fiction film, no people, no text, no logo.
+
+---- env_core.png ----
+ضمیمه: اختیاری
+پرامپت:
+A vast white chamber with a deep round turquoise-black pool and a small white-lit card slot terminal on the pool floor. Photorealistic cinematic location or object plate for a desert science-fiction film, no people, no text, no logo.
+
+صحنهٔ آخر: دست کودک و کارت کاغذی را در همان شات بساز و مرجع جدا لازم ندارد. عکس کودک واقعی استفاده نکن.
