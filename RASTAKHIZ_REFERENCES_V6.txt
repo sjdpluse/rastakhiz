@@ -1,0 +1,144 @@
+رستاخیز — کتابچهٔ مرجع بصری و تولید
+نسخهٔ ۶ — Bamiyan / The Black Citadel
+این فایل مکمل نسخهٔ پنجم است. فایل‌های V5 را حذف یا بازنویسی نکن؛ برای تولید جدید فقط از مرجع‌های V6 استفاده کن.
+
+هدف هنری
+یک فیلم علمی‌تخیلی حماسی با جغرافیای قابل‌باور بامیان، مقیاس عظیم، قاب‌های ساده و دقیق، گردوخاک واقعی، لباس‌های فرسوده و معماری یکپارچه. الهام از زبان سینمایی Dune در مقیاس، سکوت، نور طبیعی و نسبت انسان به محیط است؛ نه کپی‌کردن لباس، معماری، قاب یا طراحی اختصاصی آن فیلم.
+
+قانون مهم بامیان
+دو مجسمهٔ بزرگ بودای بامیان در مارچ ۲۰۰۱ تخریب شدند. در زمان داستان، فقط طاق‌فرورفتگی‌های خالی، غارها و آثار سنگی دیده شوند؛ مجسمهٔ کامل و سالم بودا را در منظرهٔ امروزی نساز. ساختمان سیاه در دشت بیرونی و دور از صخره‌ها و محوطهٔ تاریخی قرار دارد؛ هیچ سازه، انفجار یا تخریبی به آثار تاریخی آسیب نمی‌زند.
+
+================ ۱) مرجع‌های هویت و لباس — حفظ شوند ================
+
+ref_sajad.png / ref_sajad_face.png
+هویت، صورت، مو، ریش و تناسب بدن سجاد. هیچ تغییر چهره یا زیباسازی مجاز نیست.
+
+ref_khojasta.png / ref_khojasta_face.png
+هویت و چهرهٔ خجسته. موها، فرم صورت و لباس تأییدشده ثابت بماند.
+
+ref_machine.png
+مدل سربازهای ماشین. تمام ماشین‌ها باید از همین خانوادهٔ طراحی باشند.
+
+ref_commander.png / ref_commander_face.png
+فرمانده، سه متر قد، زره سنگین‌تر و شنل سیاه. فرمانده همان خانوادهٔ ماشین‌ها است، نه یک ربات با طراحی کاملاً متفاوت.
+
+kit_sajad.png / kit_khojasta.png / kit_both.png
+چیدمان دقیق وسایل و لباس‌ها. وسایلی که در یک شات نام برده نشده‌اند، به تصویر اضافه نشوند.
+
+prop_rifle.png / prop_sniper.png / prop_machine_rifle.png
+سلاح‌ها؛ شکل، تعداد قطعات و نسبت‌ها در تمام شات‌ها ثابت باشد.
+
+ref_card.png
+کارت اصلی سجاد. روی کارت فقط یک قلب سرخ/کهربایی باشد؛ پشت آن قلب کج و کودکانه. هیچ نوشته، عدد یا علامت دیگری اضافه نشود.
+
+================ ۲) جغرافیای ثابت فیلم ================
+
+قانون موقعیت:
+- دیوارهٔ تاریخی بامیان و دو طاق‌فرورفتگی خالی بودا در پس‌زمینهٔ سمت چپ قاب‌های استقرار دیده می‌شود.
+- ساختمان سیاه در دشت بیرونی و در فاصلهٔ چند کیلومتری، سمت راست خط افق قرار دارد.
+- آبراه سرخ از پیش‌زمینهٔ سمت چپ به سمت دشت و ساختمان در راست امتداد دارد.
+- خجسته در بیشتر نماهای بیرونی روی بلندی/پشتهٔ سمت چپ آبراه است؛ سجاد در کرانهٔ نزدیک آبراه و سپس در مسیر ساختمان حرکت می‌کند.
+- در محور نبرد، حرکت سجاد از چپ به راست است. دوربین بدون دلیل از خط ۱۸۰ درجه عبور نکند.
+- باد غالب در تمام نماهای متصل، گردوخاک را از چپ قاب به راست می‌برد. جهت شن، ردپا، شنل و دود را میان دو شات عوض نکن.
+- بامیان را به صحرای عربستان تبدیل نکن: صخره‌های فرسوده، سنگ‌ریزه، رسوبات آبرفتی و کوه‌های هندوکش باید قابل تشخیص بمانند. در دشت بیرونی، باد می‌تواند پشته‌های ماسه‌ای بلند و تپه‌های کشیده بسازد؛ این بخش، چشم‌انداز آینده‌نگر و تخیلی اطراف بامیان است، نه ادعای جغرافیای دقیق تمام دره.
+
+================ ۳) مرجع‌های جدید مکان و آبجیکت ================
+
+---- loc_bamiyan_master.png ----
+ورودی مرجع: یک عکس واقعی و واضح از درهٔ بامیان و صخرهٔ طاقچه‌ها؛ ترجیحاً یک عکس دوم از رشته‌کوه‌های اطراف.
+پرامپت:
+Photorealistic live-action location plate for an original epic science-fiction feature film, ultra-wide 2.39:1 composition. The authentic Bamiyan Valley in central Afghanistan, a high Hindu Kush mountain basin, weathered tan conglomerate cliffs, the two enormous EMPTY Buddha niches carved into the cliff face and many small cave openings visible, distant rugged mountain layers, a sparse ribbon of irrigated land near the river, broad dry alluvial gravel flats in the foreground, fine windblown mineral dust. Respect the real present-day site: the giant standing Buddha statues are absent; show the empty niches only. Natural late-afternoon light, restrained ochre and slate palette, subtle airborne dust, realistic scale and geology. No people, no modern city clutter, no tower, no intact Buddha statues, no text, no logo.
+
+---- loc_bamiyan_niches.png ----
+ورودی مرجع: عکس واقعی صخره‌های بامیان و طاق‌فرورفتگی‌ها.
+پرامپت:
+A respectful photorealistic location plate of the Bamiyan cliff face in Afghanistan. The two monumental EMPTY Buddha niches are clearly readable in the eroded sandstone-conglomerate wall, with smaller cave openings and traces of ancient rock-cut architecture around them. The statues are absent, as in the present-day site. Low oblique sunlight reveals weathered rock, dust and geological texture; distant Hindu Kush mountains remain softly visible. Cinematic 2.39:1 wide frame, no people, no reconstruction, no modern buildings, no text.
+
+---- loc_outer_basin.png ----
+ورودی مرجع: عکس واقعی دشت بامیان + عکس واقعی تپه‌های ماسه‌ای Altyn-Emel در قزاقستان فقط برای جنس باد و ماسه.
+پرامپت:
+Photorealistic empty location plate of a fictional future outer basin beside Bamiyan Valley, Afghanistan. High-altitude dry alluvial plain, pale mineral gravel, long wind-carved sand ridges and a few monumental crescent drifts inspired by Central Asian steppe deserts, never an endless Arabian dune sea. The silhouette of the Bamiyan cliffs and Hindu Kush remains faintly identifiable in the far distance. Fine dust streams close to the ground from frame-left to frame-right, layered atmospheric haze, severe open sky, natural hard sunlight, muted sand-grey and ochre palette. No palms, no lush oasis, no people, no buildings, no text.
+
+---- loc_red_channel.png ----
+ورودی مرجع: عکس آبراه سنگی/رود کم‌عمق و عکس loc_bamiyan_master.
+پرامپت:
+Photorealistic location plate of a narrow dark water channel cutting through the dry outer basin near Bamiyan. The water is shallow and slow, stained deep rust-red by iron-rich mineral sediment; dark wet banks, mineral crust, small ripples and a muted reflection of a distant black square tower. The red must look like mineral water and oxidised sediment, not blood, paint or glowing lava. Bamiyan cliffs remain in the far background. Low camera near the waterline, restrained late-afternoon light, wind-driven dust crossing the channel, no people, no text.
+
+---- ref_black_citadel.png ----
+ورودی مرجع: بدون عکس معماری؛ در صورت استفاده از عکس مرجع، فقط برای مقیاس و کنتراست سیاه/روشن.
+پرامپت:
+Create one original, physically coherent megastructure as a clean architectural location/object reference, with one main three-quarter view and small front, side and rear views of the EXACT SAME building. A colossal square-plan black monolithic data citadel, 210 metres tall and 160 metres wide, a perfectly flat roof, four subtly chamfered vertical corners, slightly inward-sloping uninterrupted faces, matte black basalt-ceramic and dark oxidised metal skin, twelve deep vertical recesses. Exactly FIVE thin horizontal amber-red light channels wrap continuously around all four faces at fixed equal vertical intervals. One tall narrow recessed entrance, 18 metres high, centred on the south-facing main facade. No windows, no arches, no classical columns, no domes, no stepped ziggurat, no extra towers, no random antennas, no lettering, no logo. Tiny scale markers at the base. Photorealistic monumental film architecture, overcast desert haze, clean geometry.
+
+---- loc_citadel_approach.png ----
+ورودی مرجع: ref_black_citadel.png + loc_outer_basin.png.
+پرامپت:
+A ground-level approach to the EXACT black square citadel from the attached architecture reference. Preserve its 210 m height, square footprint, chamfered corners, five continuous horizontal amber-red light channels and one centred 18 m recessed entrance. Show the base meeting the gravel plain through a broad black basalt foundation apron; blowing dust skims across the ground. A lone human-sized figure may be included only as a tiny scale marker. No extra buildings, no windows, no classical architecture, no design changes.
+
+---- loc_black_spine_corridor.png ----
+ورودی مرجع: ref_black_citadel.png.
+پرامپت:
+The interior threshold of the same black citadel: one straight, 60-metre-long compressed passage aligned exactly with the centred exterior entrance. Monolithic black basalt-ceramic wall planes, a low continuous amber guide line at floor level, deep shadow, a heavy rectangular gate at the far end. The corridor is part of the same square building and uses the same strict geometry. No columns, no arches, no pipes hanging randomly, no decorative machinery, no people, no text.
+
+---- loc_white_archive.png ----
+ورودی مرجع: loc_black_spine_corridor.png + ref_black_citadel.png؛ برای نور و سفیدی می‌توان یک مرجع عکس معماری مینیمال سفید ضمیمه کرد، نه عکس ستون کلاسیک.
+پرامپت:
+A vast, silent WHITE ARCHIVE HALL inside the same square black citadel. The room is 24 metres wide and 42 metres long, with a 16-metre-high ceiling. The architecture is a precise continuation of the citadel's square geometry: eight monumental white ceramic structural fins integrated into the side walls and ceiling, four on each side, tapering upward as load-bearing ribs; they are NOT Greek or Roman columns and have no capitals or bases. Eight transparent vertical stasis capsules are recessed into matching wall bays, four per side, each containing one calm clothed adult silhouette. A thin 2-centimetre sheet of still water covers the dark-white floor and reflects the fins. At the far end, the floor opens into one circular central core well. One long narrow ceiling light slot, cold diffuse top light, precise symmetry, clean uncluttered design. No marble veining, no classical capitals, no statues, no extra pillars, no random furniture, no text.
+
+---- loc_core_well.png ----
+ورودی مرجع: loc_white_archive.png + ref_mind_v6.png.
+پرامپت:
+The central CORE WELL connected directly to the white archive hall, same architectural axis and material logic. A circular black-water shaft, 18 metres in diameter, is cut into the white floor. The shaft is surrounded by a continuous white ceramic annulus that transitions into dark basalt ribs descending into the well. At the centre, a faceted black computational core is suspended 2 metres above the water by a precise mechanical magnetic gantry: four slim vertical carbon struts attach the outer ring assembly to the upper circular frame. Three concentric black-metal rings surround the core, each mechanically supported and aligned on one vertical axis. At the bottom centre of the pool is one low black terminal plinth with a single narrow white-lit card slot, visible through the water. Volumetric shafts from the ceiling, subtle caustics and a few amber points. No free-floating unexplained object, no extra rings, no second terminal, no columns.
+
+---- ref_mind_v6.png ----
+ورودی مرجع: بدون عکس؛ از loc_core_well.png فقط برای مکان و جای‌گیری استفاده کن.
+پرامپت:
+A precise object reference of ONE mechanical computational mind, shown from front and three-quarter views with identical proportions. A faceted black polyhedral core, approximately 5 metres across, enclosed by exactly THREE interlocking concentric black-metal rings on one vertical axis. Six thin radial sensor vanes sit around the outer ring. Four small mechanical suspension joints connect the ring assembly to four slim carbon struts; the object is designed to be suspended by the gantry in the attached core-well location. Restrained amber-red micro-lights deep inside the core, no face, no skull, no brain tissue, no organic flesh, no extra rings, no water, no room, no text. Photorealistic practical science-fiction machinery, dark brushed metal, physically plausible construction.
+
+---- prop_fuel_tank_v6.png ----
+ورودی مرجع: بدون عکس.
+پرامپت:
+One industrial fuel tank prop, front and three-quarter views of the exact same object. A vertical weathered steel cylinder, 8 metres high and 4 metres in diameter, mounted on four heavy steel legs, two thick feed pipes entering its lower side, one exposed isolation valve, one small amber pressure gauge and realistic service welds. Dust, rust and heat discoloration. Designed to stand beside the black citadel's outer wall. No explosion, no flames, no people, no text or logos.
+
+---- prop_scout_drone_v6.png ----
+ورودی مرجع: ref_machine.png فقط برای جنس و خانوادهٔ فلز.
+پرامپت:
+One compact autonomous scout drone, front, side and underside views of the exact same device. A 45-centimetre matte-black angular wedge body, four small enclosed ducted lift fans, one central recessed amber-red optical eye, two short stabilising fins, weathered graphite metal. Minimal, practical and mechanically plausible. No weapons, no humanoid parts, no extra eyes, no text or logo.
+
+================ ۴) چه مرجع‌های قدیمی دیگر استفاده نشوند ================
+
+در نسخهٔ ششم، این‌ها جایگزین می‌شوند:
+- ref_fortress.png → ref_black_citadel.png
+- env_desert.png و env_bones.png → loc_bamiyan_master.png + loc_outer_basin.png + loc_bamiyan_niches.png
+- env_river.png → loc_red_channel.png
+- env_hall.png → loc_white_archive.png
+- env_core.png و ref_mind.png → loc_core_well.png + ref_mind_v6.png
+- prop_fuel_tank.png → prop_fuel_tank_v6.png
+- مرجع‌های قدیمی سفینه، سرباز و لباس فقط در صورتی حفظ شوند که طراحی‌شان قبلاً تأیید شده باشد.
+
+================ ۵) قواعد بارگذاری مرجع‌ها ================
+
+برای ساخت عکس هر شات:
+1. اگر شخصیت دارد: اول ref_sajad یا ref_khojasta یا ref_machine/ref_commander.
+2. مرجع مکان همان شات: loc_bamiyan_master / loc_outer_basin / loc_black_citadel / loc_white_archive / loc_core_well.
+3. فقط اگر شیء مهم در قاب است، kit یا prop همان شیء را اضافه کن.
+4. عکس سینمایی فقط برای قاب، ارتفاع دوربین، فاصله کانونی و جهت نور است؛ چهره، لباس و آبجیکت عکس را کاپی نکن.
+5. اگر محدودیت تعداد تصویر داری، هویت شخصیت را فدای عکس سینمایی نکن؛ قاب را با متن شات تعریف کن.
+
+برای Google Vids:
+1. shotXXX.png نخستین فریم و مرجع مطلق است.
+2. بعد از آن فقط مرجع هویت شخصیت اصلی را بده.
+3. مرجع سوم را برای لوکیشن یا آبجیکت بحرانی همان شات انتخاب کن.
+4. عکس سینمایی را به Vids نده.
+5. در هر ویدیو فقط حرکت نوشته‌شده را اجرا کن؛ مکان، لباس، صورت، تعداد حلقه‌ها و جای اشیا تغییر نکند.
+
+================ ۶) قانون کیفیت ================
+
+- یک تصویر مرجع مکان را در تمام شات‌های همان مکان تکرار کن؛ برای هر شات یک ساختمان یا سالون تازه نساز.
+- ساختمان بیرونی همیشه مربع، سیاه، بدون پنجره و با دقیقاً پنج خط نور افقی است.
+- مغز همیشه یک هستهٔ چندوجهی و دقیقاً سه حلقهٔ مکانیکی دارد؛ این سه حلقه با پنج حلقهٔ نور بیرونی ساختمان اشتباه نشوند.
+- سالون سفید همیشه هشت بالهٔ سازه‌ای یکپارچه دارد؛ ستون کلاسیک، سرستون، قوس یونانی و رومی ممنوع.
+- آب سالون یک لایهٔ نازک ۲ سانتی‌متری است؛ فقط شفت مرکزی عمیق و قابل شیرجه‌زدن است.
+- شفت مغز، هسته، سه حلقه و جای کارت باید روی یک محور عمودی باشند.
+- هر شات فقط یک نقطهٔ توجه اصلی داشته باشد. جزئیات تزئینی اضافه نکن.
+- گردوخاک در شات‌های بیرونی طبیعی و وابسته به باد باشد؛ نه مه یکنواختی که همه‌چیز را محو کند.
+- آثار بامیان را محترمانه و مطابق وضعیت امروز نشان بده؛ مجسمهٔ کامل بودا را بازسازی نکن.
